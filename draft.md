@@ -45,6 +45,8 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 + [Semantic segmentation in rplatypus and pyplatypus: what is in the box](https://datascienceguts.com/posts/2026-11-12-segmentation-tour/)
 + [Preparing the Data: Cattell's 16 Factor Personality Measure](http://www.deeplytrivial.com/2026/11/preparing-data-cattells-16-factor.html)
 
++ [r4sub: an R ecosystem for regulatory submission readiness](https://r4sub.github.io/r4sub/): a CRAN meta-package that installs and loads the R4SUB packages for clinical submission work (traceability, scoring, risk, data and profiling), aimed at building and checking SDTM and ADaM deliverables in R.
+
 ### Resources
 
 + [Quantitative Genetics from Scratch in R: a free online book](https://tidyecology.com/book/)
