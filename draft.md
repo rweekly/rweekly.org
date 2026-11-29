@@ -71,6 +71,9 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 **GitHub or Bitbucket or GitLab**
 
++ [ggclusteroutline](https://github.com/nbatada/ggclusteroutline) - Reposition cluster labels on crowded UMAP, t-SNE and PCA plots, with optional outlines. [NSCLC before and after](https://github.com/nbatada/ggclusteroutline/blob/main/man/figures/label-positions.png)
+
+
 + [{OrthoScoreTraj} 0.4.0](https://github.com/Abdelmoumene-Chetibi/OrthoScoreTraj): Dropout-orthogonal gene signature scoring and UMAP-free geodesic trajectory inference for single-cell RNA-seq, with an RcppArmadillo backend and donor-aware GAM dynamic gene testing.
 + [mordew - Build, test and ship MCP servers as R packages](https://github.com/ThinkR-open/mordew)
 
