@@ -18,11 +18,15 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### Insights
 
++ [rOpenSci News Digest, November 2026](https://ropensci.org/blog/2026/11/26/news-november-2026/)
 
 
 ### R in the Real World
 
 + [What CDISC programming actually delivers](https://techworkslab.com/insights-what-cdisc-programming-delivers): why a submission team should treat CDISC work as engineering rather than data conversion, walking through SDTM and ADaM derivations, define.xml that matches the data, TLF traceability, and Pinnacle 21 and CDISC CORE conformance evidence that the whole package has to keep in agreement.
+
++ [TidyTuesday 2026/47](https://karaman.is/blog/2026/11/tidytuesday-2026-47)
++ [TidyTuesday 2026/48](https://karaman.is/blog/2026/11/tidytuesday-2026-48)
 
 
 
@@ -46,17 +50,21 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 + [How to build job-ready clinical data programming skills](https://edusharktraining.com/blog-clinical-data-programming-skills): a practical order for learning clinical data programming, covering fluency in SAS or R plus SQL, the statistics and estimands you actually use, CDISC SDTM before ADaM, and how a submission is organised around traceability and controlled terminology.
 
 + [Compare Bookmaker Odds in R with oddsapiio](https://odds-api.io/blog/compare-bookmaker-odds-r) - Pulls one fixture's odds from eight bookmakers into a data frame with the CRAN package {oddsapiio}, then computes bookmaker margins, the best price per outcome, no-vig fair odds and a {ggplot2} chart.
-+ [More visits had long waits. What changed?](https://doesithold.hashnode.dev/more-visits-had-long-waits-what-changed) - A short base R example compares observed and directly standardized proportions in a fictional clinic, where the mix of scheduled visits and walk-ins changes.
-+ [Agents in Production: Build an AI Chat App with Shiny and {shinychat}](https://www.jumpingrivers.com/blog/agents-in-production-shiny/)
-+ [Dynamic Programming for PK Dose Sequences](https://al-garik.github.io/ks-blog/posts/2026-11-09-dp-PK/)
-+ [Semantic segmentation in rplatypus and pyplatypus: what is in the box](https://datascienceguts.com/posts/2026-11-12-segmentation-tour/)
-+ [Preparing the Data: Cattell's 16 Factor Personality Measure](http://www.deeplytrivial.com/2026/11/preparing-data-cattells-16-factor.html)
 
 + [r4sub: an R ecosystem for regulatory submission readiness](https://r4sub.github.io/r4sub/): a CRAN meta-package that installs and loads the R4SUB packages for clinical submission work (traceability, scoring, risk, data and profiling), aimed at building and checking SDTM and ADaM deliverables in R.
+
++ [Splitting Large Queries to Brazil's Official Statistics API with ibger](https://ropensci.org/blog/2026/11/23/ibger/)
++ [The NOT_CRAN Line I Don't Remember Writing](https://drmowinckels.io/blog/2026/not-cran/)
++ [Permutation tests in R: let your data build its own null distribution](https://statsandr.com/blog/permutation-tests-in-r/)
++ [Beta vs M values: which scale to test methylation on](https://pseudocount.com/posts/beta-vs-m-values-methylation/)
++ [A fixed mitochondrial cutoff can delete a cell type](https://pseudocount.com/posts/fixed-mitochondrial-cutoff/)
++ [LRT vs Wald in DESeq2: which question is tested?](https://pseudocount.com/posts/lrt-vs-wald-deseq2/)
 
 ### Resources
 
 + [Quantitative Genetics from Scratch in R: a free online book](https://tidyecology.com/book/)
++ [pyr.js: Python and R in HTML, documentation and examples](https://thierrymoudiki.github.io/blog/2026/11/22/python/r/javascript/py_js_2)
++ [Survivor Stats DB: the companion site to {survivoR}](http://gradientdescending.com/survivor-stats-db-the-companion-site-to-survivor/)
 
 ### New Packages
 
@@ -67,6 +75,46 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 **CRAN**
 
 + [{edgemodelr} 0.7.0](https://cran.r-project.org/package=edgemodelr): Run large language models locally in R from 'GGUF' files via 'llama.cpp', with model loading, streaming text completions, embedding extraction, and grammar-constrained output, and no external API.
++ [{tm.hyslaw} 0.2.0](https://cran.r-project.org/package=tm.hyslaw): 'teal' Modules for Hy's Law Monitoring and Evaluation of Drug-Induced Serious Hepatotoxicity (eDISH) Plots
++ [{tm.ttni} 0.1.0](https://cran.r-project.org/package=tm.ttni): 'teal' Module for Time-to-Next-Intervention and Time-to-Event Tables
++ [{ssrfr} 1.0.0](https://cran.r-project.org/package=ssrfr): Server-Side Request Forgery Guard for Outbound Requests
++ [{emplikDTA} 0.1.0](https://cran.r-project.org/package=emplikDTA): Empirical Likelihood Inference for Diagnostic Test Accuracy
++ [{metascience} 0.1.0](https://cran.r-project.org/package=metascience): Catalogue and Shared Infrastructure for Open Metascience Tools
++ [{AIRes} 0.1.0](https://cran.r-project.org/package=AIRes): Declared Use of Artificial Intelligence in Research Publications and Policies
++ [{DesignComplexSurvival} 0.4.0](https://cran.r-project.org/package=DesignComplexSurvival): Simulation-Free Design of Complex Time-to-Event Trials
++ [{statelier} 0.2.0](https://cran.r-project.org/package=statelier): Confidence Intervals and Hypothesis Tests with a Consistent Layout
++ [{AFTMicroMed} 0.0.2](https://cran.r-project.org/package=AFTMicroMed): Microbiome Mediation Analysis with Accelerated Failure Time Model
++ [{feasiblesize} 0.1.0](https://cran.r-project.org/package=feasiblesize): Feasible Sample Sizes from Incomplete Design Information
++ [{adarvmapsr} 0.1.20](https://cran.r-project.org/package=adarvmapsr): Interactive Epidemiological Spot Maps for India
++ [{bodycon} 0.2.1](https://cran.r-project.org/package=bodycon): Estimation of Animal Body Condition Indices
++ [{knbsdata} 0.5.0](https://cran.r-project.org/package=knbsdata): Discover, Retrieve and Cite Official Kenyan Statistics
++ [{correctedWS} 0.1.0](https://cran.r-project.org/package=correctedWS): Corrected Welch-Satterthwaite Degrees of Freedom
++ [{survlearning} 0.3.5](https://cran.r-project.org/package=survlearning): Unified Statistical Learning for Survival and Reliability
++ [{bayesintervals} 3.0.0](https://cran.r-project.org/package=bayesintervals): Reducible Imprecision and Bayesian Intervals for Mixed Models
++ [{largecardinals} 0.1.0](https://cran.r-project.org/package=largecardinals): Symbolic Large Cardinals and Scoped Finite Mathematical Models
++ [{flatratemath} 0.2.0](https://cran.r-project.org/package=flatratemath): Benchmark Math for Flat-Rate Software Subscriptions
++ [{NeutroDOE} 0.1.0](https://cran.r-project.org/package=NeutroDOE): Neutrosophic Analysis of Experimental Designs
++ [{precisionenvelope} 0.1.0](https://cran.r-project.org/package=precisionenvelope): Sharp Precision Envelopes for Outcomes Missing at Random
++ [{AMRvalid} 1.0.0](https://cran.r-project.org/package=AMRvalid): Population-Aware Evaluation of Antimicrobial Resistance Predictions
++ [{cohortBuilder.db} 1.0.0](https://cran.r-project.org/package=cohortBuilder.db): Database Source Layer for 'cohortBuilder'
++ [{seqout} 0.2.8](https://cran.r-project.org/package=seqout): Client for Querying the 'Seqout' Genomics Metadata Database
++ [{Bstergm} 0.1.0](https://cran.r-project.org/package=Bstergm): Bayesian Separable Temporal Exponential Random Graph Models
++ [{visNICE} 1.0.0](https://cran.r-project.org/package=visNICE): Visualise NICE Guidance Documents in a Network
++ [{MoPlot} 0.1.0](https://cran.r-project.org/package=MoPlot): Visualize and Interpret Contrasts in Regression Models
++ [{taxaudit} 0.1.0](https://cran.r-project.org/package=taxaudit): Taxonomic Audit, Character Ontology, and Pairwise Diagnosability
++ [{factorDistADMM} 0.1.6](https://cran.r-project.org/package=factorDistADMM): Distributed ADMM for High-Dimensional Static Factor Models
++ [{MixedDeepMM} 0.1.0](https://cran.r-project.org/package=MixedDeepMM): Deep Mixture Models for Continuous and Mixed-Type Data
++ [{IFLSTM} 0.1.0](https://cran.r-project.org/package=IFLSTM): Intuitionistic Fuzzy Long Short-Term Memory Network for Time Series
++ [{pharos} 0.1.6](https://cran.r-project.org/package=pharos): Descriptive Statistics Graphics and Utilities
++ [{finid} 0.1.1](https://cran.r-project.org/package=finid): Validation and Normalization of Financial Identifiers
++ [{deephelp} 0.3.5](https://cran.r-project.org/package=deephelp): Translate R Help Pages to Chinese with 'DeepSeek'
++ [{horizonclaims} 0.1.0](https://cran.r-project.org/package=horizonclaims): Claims About the Risk at a Fixed Time from Censored Data
++ [{DistFamilyFit} 0.1.1](https://cran.r-project.org/package=DistFamilyFit): Fitting and Comparing Flexible Continuous Distribution Families
++ [{fewclust} 0.4.3](https://cran.r-project.org/package=fewclust): Regression for Clustered Binary Outcomes with Few Clusters
++ [{UnitTrans} 0.2.0](https://cran.r-project.org/package=UnitTrans): Distributions on the Unit Interval via Transformations of Baseline Laws
++ [{pamflow} 0.6.1](https://cran.r-project.org/package=pamflow): End-to-End Passive Acoustic Monitoring Workflow
++ [{condepe} 0.1.0](https://cran.r-project.org/package=condepe): Access the Open Data of the Pernambuco Observatory
++ [{Bergm.ws} 0.1.0](https://cran.r-project.org/package=Bergm.ws): Bayesian Multi-Layer ERGMs for Weighted and Signed Weighted Networks
 
 
 **Bioconductor**
@@ -92,33 +140,33 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 + [{shinyglass} 0.6.0](https://cran.r-project.org/package=shinyglass) - Liquid Glass themes for Shiny. This version adds a mouse-following shine on cards and buttons, a shrinking top bar on dashboards, glass sliders and progress bars, and a motion = FALSE switch.
 + [olsrr 0.7.1](https://blog.rsquaredacademy.com/posts/olsrr-0-7-1/) - corrected Breusch-Pagan (Holm), Cramér-von Mises and MSE/RMSE results, with before/after code for each fix.
 + [covr 4.0.0](https://www.jimhester.com/post/covr-4-0-0/) - faster coverage, experimental branch coverage, and coverage of Rust code and Shiny apps.
-+ [prrd 0.1.0 at CRAN: Now With Real Concurrency](http://dirk.eddelbuettel.com/blog/2026/11/07#prrd_0.1.0)
-+ [{ellmer} 0.5.2](https://cran.r-project.org/package=ellmer): Chat with Large Language Models - [diffify](https://diffify.com/R/ellmer)
-+ [{dials} 1.4.5](https://cran.r-project.org/package=dials): Tools for Creating Tuning Parameter Values - [diffify](https://diffify.com/R/dials)
-+ [{shinytest2} 0.6.0](https://cran.r-project.org/package=shinytest2): Testing for Shiny Applications - [diffify](https://diffify.com/R/shinytest2)
-+ [{marquee} 1.3.0](https://cran.r-project.org/package=marquee): Markdown Parser and Renderer for R Graphics - [diffify](https://diffify.com/R/marquee)
-+ [{cffr} 1.4.3](https://cran.r-project.org/package=cffr): Generate Citation File Format ('CFF') Metadata - [diffify](https://diffify.com/R/cffr)
-+ [{geomorph} 4.1.2](https://cran.r-project.org/package=geomorph): Geometric Morphometric Analyses of 2D and 3D Landmark Data - [diffify](https://diffify.com/R/geomorph)
-+ [{evgam} 1.0.3](https://cran.r-project.org/package=evgam): Generalised Additive Extreme Value Models - [diffify](https://diffify.com/R/evgam)
-+ [{stm} 1.3.10](https://cran.r-project.org/package=stm): Estimation of the Structural Topic Model - [diffify](https://diffify.com/R/stm)
-+ [{ieugwasr} 1.2.1](https://cran.r-project.org/package=ieugwasr): Interface to the 'OpenGWAS' Database API - [diffify](https://diffify.com/R/ieugwasr)
-+ [{stream} 2.0.7](https://cran.r-project.org/package=stream): Infrastructure for Data Stream Mining - [diffify](https://diffify.com/R/stream)
-+ [{KrigInv} 1.4.3](https://cran.r-project.org/package=KrigInv): Kriging-Based Inversion for Deterministic and Noisy Computer Experiments - [diffify](https://diffify.com/R/KrigInv)
-+ [{scrutiny} 1.0.0](https://cran.r-project.org/package=scrutiny): Error Detection in Science - [diffify](https://diffify.com/R/scrutiny)
-+ [{bgw} 0.1.5](https://cran.r-project.org/package=bgw): Bunch-Gay-Welsch Statistical Estimation - [diffify](https://diffify.com/R/bgw)
-+ [{connectapi} 0.13.0](https://cran.r-project.org/package=connectapi): Utilities for Interacting with the 'Posit Connect' Server API - [diffify](https://diffify.com/R/connectapi)
-+ [{RKaggle} 0.1.2](https://cran.r-project.org/package=RKaggle): 'Kaggle' Dataset Downloader 'API' - [diffify](https://diffify.com/R/RKaggle)
-+ [{assertr} 3.1.0](https://cran.r-project.org/package=assertr): Assertive Programming for R Analysis Pipelines - [diffify](https://diffify.com/R/assertr)
-+ [{grates} 1.8.1](https://cran.r-project.org/package=grates): Grouped Date Classes - [diffify](https://diffify.com/R/grates)
-+ [{propagate} 1.3-0](https://cran.r-project.org/package=propagate): Propagation of Uncertainty - [diffify](https://diffify.com/R/propagate)
-+ [{sdcTable} 0.34.1](https://cran.r-project.org/package=sdcTable): Methods for Statistical Disclosure Control in Tabular Data - [diffify](https://diffify.com/R/sdcTable)
-+ [{cppRouting} 4.1](https://cran.r-project.org/package=cppRouting): Algorithms for Routing and Solving the Traffic Assignment Problem - [diffify](https://diffify.com/R/cppRouting)
-+ [{DDIwR} 0.24](https://cran.r-project.org/package=DDIwR): DDI with R - [diffify](https://diffify.com/R/DDIwR)
-+ [{dittodb} 0.1.12](https://cran.r-project.org/package=dittodb): A Test Environment for Database Requests - [diffify](https://diffify.com/R/dittodb)
-+ [{rtrim} 2.4.0](https://cran.r-project.org/package=rtrim): Trends and Indices for Monitoring Data - [diffify](https://diffify.com/R/rtrim)
-+ [{cati} 0.99.7](https://cran.r-project.org/package=cati): Community Assembly by Traits: Individuals and Beyond - [diffify](https://diffify.com/R/cati)
-+ [{bayesammi} 1.0.0](https://cran.r-project.org/package=bayesammi): Bayesian Estimation of the Additive Main Effects and Multiplicative Interaction Model - [diffify](https://diffify.com/R/bayesammi)
 + [{dbparser} 2.3.0](https://cran.r-project.org/package=dbparser): Drugs Databases Parser - [diffify](https://diffify.com/R/dbparser)
++ [Shiny for R 1.15](https://opensource.posit.co/blog/2026-11-23_shiny-r-1-15/)
++ [RcppDate 0.0.8: New Upstream](http://dirk.eddelbuettel.com/blog/2026/11/27#rcppdate_0.0.8)
++ [RcppArmadillo 15.8.0-1 on CRAN: New Upstream](http://dirk.eddelbuettel.com/blog/2026/11/22#rcpparmadillo_15.8.0-1)
++ [{EnvStats} 3.1.0](https://cran.r-project.org/package=EnvStats): Package for Environmental Statistics, Including US EPA Guidance - [diffify](https://diffify.com/R/EnvStats)
++ [{DBItest} 1.9.0](https://cran.r-project.org/package=DBItest): Testing DBI Backends - [diffify](https://diffify.com/R/DBItest)
++ [{discrim} 1.2.0](https://cran.r-project.org/package=discrim): Model Wrappers for Discriminant Analysis - [diffify](https://diffify.com/R/discrim)
++ [{bamlss} 1.2-6](https://cran.r-project.org/package=bamlss): Bayesian Additive Models for Location, Scale, and Shape (and Beyond) - [diffify](https://diffify.com/R/bamlss)
++ [{roll} 1.2.1](https://cran.r-project.org/package=roll): Rolling and Expanding Statistics - [diffify](https://diffify.com/R/roll)
++ [{poilog} 0.5.0](https://cran.r-project.org/package=poilog): Poisson Lognormal and Bivariate Poisson Lognormal Distribution - [diffify](https://diffify.com/R/poilog)
++ [{pimeta} 1.1.4](https://cran.r-project.org/package=pimeta): Prediction Intervals for Random-Effects Meta-Analysis - [diffify](https://diffify.com/R/pimeta)
++ [{rnndescent} 0.3.0](https://cran.r-project.org/package=rnndescent): Nearest Neighbor Descent Method for Approximate Nearest Neighbors - [diffify](https://diffify.com/R/rnndescent)
++ [{revdbayes} 1.5.8](https://cran.r-project.org/package=revdbayes): Ratio-of-Uniforms Sampling for Bayesian Extreme Value Analysis - [diffify](https://diffify.com/R/revdbayes)
++ [{rules} 1.1.0](https://cran.r-project.org/package=rules): Model Wrappers for Rule-Based Models - [diffify](https://diffify.com/R/rules)
++ [{BayesX} 0.3-4](https://cran.r-project.org/package=BayesX): R Utilities Accompanying the Software Package BayesX - [diffify](https://diffify.com/R/BayesX)
++ [{bigrquerystorage} 1.3.1](https://cran.r-project.org/package=bigrquerystorage): An Interface to Google's 'BigQuery Storage' API - [diffify](https://diffify.com/R/bigrquerystorage)
++ [{BayesXsrc} 3.0-8](https://cran.r-project.org/package=BayesXsrc): Distribution of the 'BayesX' C++ Sources - [diffify](https://diffify.com/R/BayesXsrc)
++ [{xplorerr} 0.2.1](https://cran.r-project.org/package=xplorerr): Tools for Interactive Data Exploration - [diffify](https://diffify.com/R/xplorerr)
++ [{bonsai} 0.5.0](https://cran.r-project.org/package=bonsai): Model Wrappers for Tree-Based Models - [diffify](https://diffify.com/R/bonsai)
++ [{locuszoomr} 1.4.0](https://cran.r-project.org/package=locuszoomr): Gene Locus Plot with Gene Annotations - [diffify](https://diffify.com/R/locuszoomr)
++ [{R2BayesX} 1.1-7](https://cran.r-project.org/package=R2BayesX): Estimate Structured Additive Regression Models with 'BayesX' - [diffify](https://diffify.com/R/R2BayesX)
++ [{cancensus} 0.6.3](https://cran.r-project.org/package=cancensus): Access, Retrieve, and Work with Canadian Census Data and Geography - [diffify](https://diffify.com/R/cancensus)
++ [{immunarch} 0.11.0](https://cran.r-project.org/package=immunarch): Multi-Modal Immune Repertoire Analytics for Immunotherapy and Vaccine Design in R - [diffify](https://diffify.com/R/immunarch)
++ [{rice} 2.4.1](https://cran.r-project.org/package=rice): Radiocarbon Equations - [diffify](https://diffify.com/R/rice)
++ [{Compositional} 8.6](https://cran.r-project.org/package=Compositional): Compositional Data Analysis - [diffify](https://diffify.com/R/Compositional)
++ [{vapour} 0.20.0](https://cran.r-project.org/package=vapour): Access to the 'Geospatial Data Abstraction Library' ('GDAL') - [diffify](https://diffify.com/R/vapour)
++ [{blockmodeling} 1.1.9](https://cran.r-project.org/package=blockmodeling): Generalized and Classical Blockmodeling of Valued Networks - [diffify](https://diffify.com/R/blockmodeling)
 
 ### Videos and Podcasts
 
@@ -136,6 +184,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 ### R Internationally
 
 + [R for Journalists](https://ryomakom.github.io/r-course/index.html) (in Japanese)
++ [Set : la géométrie cachée d’un jeu de cartes](https://pyranhia.eu/posts/202612-set/set.html) (in French)
 
 <!--<div class="post-more-begin></div><div class="post-more-end"></div>-->
 
