@@ -36,6 +36,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### Tutorials
 
++ [What changes when the same ten people are measured twice? A reproducible example with R's sleep data](https://demoivre.ru/en/paired-analysis/)
 + [LightLogR: an interactive masterclass on personal light exposure](https://tscnlab.github.io/LightLogR_webinar/sleep-europe-masterclass.html) - A free R workshop developed for Sleep Europe 2026. Run examples directly in your browser, from importing and visualizing wearable light data to combining light measurements with sleep diaries using LightLogR, Global Light Commons, and glcdp. Includes downloadable code and data.
 
 + [How to build job-ready clinical data programming skills](https://edusharktraining.com/blog-clinical-data-programming-skills): a practical order for learning clinical data programming, covering fluency in SAS or R plus SQL, the statistics and estimands you actually use, CDISC SDTM before ADaM, and how a submission is organised around traceability and controlled terminology.
