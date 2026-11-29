@@ -83,6 +83,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 <i>🔍 [Search on R-universe](https://r-universe.dev/search/) 🔍</i>
 
++ [mvgam 2.0 on CRAN: State-Space models built on brms](https://ecogambler.netlify.app/blog/mvgam-2/)
 + [{shinyglass} 0.6.0](https://cran.r-project.org/package=shinyglass) - Liquid Glass themes for Shiny. This version adds a mouse-following shine on cards and buttons, a shrinking top bar on dashboards, glass sliders and progress bars, and a motion = FALSE switch.
 + [olsrr 0.7.1](https://blog.rsquaredacademy.com/posts/olsrr-0-7-1/) - corrected Breusch-Pagan (Holm), Cramér-von Mises and MSE/RMSE results, with before/after code for each fix.
 + [covr 4.0.0](https://www.jimhester.com/post/covr-4-0-0/) - faster coverage, experimental branch coverage, and coverage of Rust code and Shiny apps.
