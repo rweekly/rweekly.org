@@ -66,6 +66,34 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 <i>🔍 [Search on R-universe](https://r-universe.dev/search/) 🔍</i>
 
++ [prrd 0.1.0 at CRAN: Now With Real Concurrency](http://dirk.eddelbuettel.com/blog/2026/11/07#prrd_0.1.0)
++ [{ellmer} 0.5.2](https://cran.r-project.org/package=ellmer): Chat with Large Language Models - [diffify](https://diffify.com/R/ellmer)
++ [{dials} 1.4.5](https://cran.r-project.org/package=dials): Tools for Creating Tuning Parameter Values - [diffify](https://diffify.com/R/dials)
++ [{shinytest2} 0.6.0](https://cran.r-project.org/package=shinytest2): Testing for Shiny Applications - [diffify](https://diffify.com/R/shinytest2)
++ [{marquee} 1.3.0](https://cran.r-project.org/package=marquee): Markdown Parser and Renderer for R Graphics - [diffify](https://diffify.com/R/marquee)
++ [{cffr} 1.4.3](https://cran.r-project.org/package=cffr): Generate Citation File Format ('CFF') Metadata - [diffify](https://diffify.com/R/cffr)
++ [{geomorph} 4.1.2](https://cran.r-project.org/package=geomorph): Geometric Morphometric Analyses of 2D and 3D Landmark Data - [diffify](https://diffify.com/R/geomorph)
++ [{evgam} 1.0.3](https://cran.r-project.org/package=evgam): Generalised Additive Extreme Value Models - [diffify](https://diffify.com/R/evgam)
++ [{stm} 1.3.10](https://cran.r-project.org/package=stm): Estimation of the Structural Topic Model - [diffify](https://diffify.com/R/stm)
++ [{ieugwasr} 1.2.1](https://cran.r-project.org/package=ieugwasr): Interface to the 'OpenGWAS' Database API - [diffify](https://diffify.com/R/ieugwasr)
++ [{stream} 2.0.7](https://cran.r-project.org/package=stream): Infrastructure for Data Stream Mining - [diffify](https://diffify.com/R/stream)
++ [{KrigInv} 1.4.3](https://cran.r-project.org/package=KrigInv): Kriging-Based Inversion for Deterministic and Noisy Computer Experiments - [diffify](https://diffify.com/R/KrigInv)
++ [{scrutiny} 1.0.0](https://cran.r-project.org/package=scrutiny): Error Detection in Science - [diffify](https://diffify.com/R/scrutiny)
++ [{bgw} 0.1.5](https://cran.r-project.org/package=bgw): Bunch-Gay-Welsch Statistical Estimation - [diffify](https://diffify.com/R/bgw)
++ [{connectapi} 0.13.0](https://cran.r-project.org/package=connectapi): Utilities for Interacting with the 'Posit Connect' Server API - [diffify](https://diffify.com/R/connectapi)
++ [{RKaggle} 0.1.2](https://cran.r-project.org/package=RKaggle): 'Kaggle' Dataset Downloader 'API' - [diffify](https://diffify.com/R/RKaggle)
++ [{assertr} 3.1.0](https://cran.r-project.org/package=assertr): Assertive Programming for R Analysis Pipelines - [diffify](https://diffify.com/R/assertr)
++ [{grates} 1.8.1](https://cran.r-project.org/package=grates): Grouped Date Classes - [diffify](https://diffify.com/R/grates)
++ [{propagate} 1.3-0](https://cran.r-project.org/package=propagate): Propagation of Uncertainty - [diffify](https://diffify.com/R/propagate)
++ [{sdcTable} 0.34.1](https://cran.r-project.org/package=sdcTable): Methods for Statistical Disclosure Control in Tabular Data - [diffify](https://diffify.com/R/sdcTable)
++ [{cppRouting} 4.1](https://cran.r-project.org/package=cppRouting): Algorithms for Routing and Solving the Traffic Assignment Problem - [diffify](https://diffify.com/R/cppRouting)
++ [{DDIwR} 0.24](https://cran.r-project.org/package=DDIwR): DDI with R - [diffify](https://diffify.com/R/DDIwR)
++ [{dittodb} 0.1.12](https://cran.r-project.org/package=dittodb): A Test Environment for Database Requests - [diffify](https://diffify.com/R/dittodb)
++ [{rtrim} 2.4.0](https://cran.r-project.org/package=rtrim): Trends and Indices for Monitoring Data - [diffify](https://diffify.com/R/rtrim)
++ [{cati} 0.99.7](https://cran.r-project.org/package=cati): Community Assembly by Traits: Individuals and Beyond - [diffify](https://diffify.com/R/cati)
++ [{bayesammi} 1.0.0](https://cran.r-project.org/package=bayesammi): Bayesian Estimation of the Additive Main Effects and Multiplicative Interaction Model - [diffify](https://diffify.com/R/bayesammi)
++ [{dbparser} 2.3.0](https://cran.r-project.org/package=dbparser): Drugs Databases Parser - [diffify](https://diffify.com/R/dbparser)
+
 ### Videos and Podcasts
 
 + [Listen to the R-Weekly Highlights Podcast](https://serve.podhome.fm/r-weekly-highlights)
