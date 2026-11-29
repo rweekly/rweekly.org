@@ -1,6 +1,6 @@
 ---
 layout: draft
-title: R Weekly 2026-W48
+title: R Weekly 2026-W49
 description: Draft of the R Weekly
 image: https://rweekly.org/public/facebook.png
 ---
@@ -173,6 +173,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 ### Videos and Podcasts
 
 + [Listen to the R-Weekly Highlights Podcast](https://serve.podhome.fm/r-weekly-highlights)
++ [R Consortium R+AI Conference 2026](https://www.youtube.com/playlist?list=PLKR6DLgnaL18)
 
 
 ### Gist & Cookbook
