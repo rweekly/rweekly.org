@@ -33,6 +33,8 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 ### R in Organizations
 
 + [“Just ask the model for translation”](https://rtask.thinkr.fr/just-ask-the-model-for-translation/)
++ [Posit's 2026 Open Source Pledge update](https://posit.co/blog/posit-open-source-pledge-2026)
++ [SAS and Posit partner for governed AI in life sciences](https://posit.co/blog/sas-and-posit-partner-governed-ai-life-sciences)
 
 ### R in Academia
 
