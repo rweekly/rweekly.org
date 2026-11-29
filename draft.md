@@ -85,6 +85,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 <i>🔍 [Search on R-universe](https://r-universe.dev/search/) 🔍</i>
 
++ [{gridpin} 0.10.0](https://gridpin.r-universe.dev/gridpin) - Offline geocoding with one file per country: this release adds Poland and New Zealand, 13 countries in total. Installs from R-universe, not on CRAN.
 + [mvgam 2.0 on CRAN: State-Space models built on brms](https://ecogambler.netlify.app/blog/mvgam-2/)
 + [{shinyglass} 0.6.0](https://cran.r-project.org/package=shinyglass) - Liquid Glass themes for Shiny. This version adds a mouse-following shine on cards and buttons, a shrinking top bar on dashboards, glass sliders and progress bars, and a motion = FALSE switch.
 + [olsrr 0.7.1](https://blog.rsquaredacademy.com/posts/olsrr-0-7-1/) - corrected Breusch-Pagan (Holm), Cramér-von Mises and MSE/RMSE results, with before/after code for each fix.
