@@ -36,6 +36,8 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### Tutorials
 
++ [LightLogR: an interactive masterclass on personal light exposure](https://tscnlab.github.io/LightLogR_webinar/sleep-europe-masterclass.html) - A free R workshop developed for Sleep Europe 2026. Run examples directly in your browser, from importing and visualizing wearable light data to combining light measurements with sleep diaries using LightLogR, Global Light Commons, and glcdp. Includes downloadable code and data.
+
 + [How to build job-ready clinical data programming skills](https://edusharktraining.com/blog-clinical-data-programming-skills): a practical order for learning clinical data programming, covering fluency in SAS or R plus SQL, the statistics and estimands you actually use, CDISC SDTM before ADaM, and how a submission is organised around traceability and controlled terminology.
 
 + [Compare Bookmaker Odds in R with oddsapiio](https://odds-api.io/blog/compare-bookmaker-odds-r) - Pulls one fixture's odds from eight bookmakers into a data frame with the CRAN package {oddsapiio}, then computes bookmaker margins, the best price per outcome, no-vig fair odds and a {ggplot2} chart.
