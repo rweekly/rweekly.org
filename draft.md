@@ -42,6 +42,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### Tutorials
 
++ [How imputation can distort a correlation](https://statharboranalytics.com/imputation-correlation): A reproducible base-R simulation showing why mean and median imputation can weaken a correlation, while deterministic regression imputation can make it look stronger without changing the fitted slope.
 + [Data quality on the ISO/IEC 25012 model, without a data dictionary](https://halukdemirhan.com/writing/data-quality-without-a-data-dictionary/)
 
 + [Unidentified forecasting object: Using epidemiological forecasting methods to predict the number of reported UFO sightings](https://jcken95.github.io/projects/unidentified-forecasting-object.html)
