@@ -8,11 +8,15 @@ image: https://rweekly.org/public/facebook.png
 
 + [How to have (my) content shared by R Weekly?](https://github.com/rweekly/rweekly.org#how-to-have-my-content-shared-by-r-weekly)
 
-This week’s release was curated by [](), with help from the R Weekly team members and contributors.
+This week’s release was curated by [Sam Parmar](https://github.com/parmsam), with help from the R Weekly team members and contributors.
 
 
 
 ### Highlight
+
++ [The NOT_CRAN Line I Don't Remember Writing](https://drmowinckels.io/blog/2026/not-cran/)
++ [covr 4.0.0](https://www.jimhester.com/post/covr-4-0-0/)
++ [mordew - Build, test and ship MCP servers as R packages](https://github.com/ThinkR-open/mordew)
 
 
 
@@ -57,6 +61,9 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 + [Splitting Large Queries to Brazil's Official Statistics API with ibger](https://ropensci.org/blog/2026/11/23/ibger/)
 + [The NOT_CRAN Line I Don't Remember Writing](https://drmowinckels.io/blog/2026/not-cran/)
+
+![The NOT_CRAN Line I Don't Remember Writing](https://raw.githubusercontent.com/rweekly/image/master/2026/W49/not-cran-confused_600.png)
+
 + [Permutation tests in R: let your data build its own null distribution](https://statsandr.com/blog/permutation-tests-in-r/)
 + [Beta vs M values: which scale to test methylation on](https://pseudocount.com/posts/beta-vs-m-values-methylation/)
 + [A fixed mitochondrial cutoff can delete a cell type](https://pseudocount.com/posts/fixed-mitochondrial-cutoff/)
@@ -129,7 +136,9 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 
 + [{OrthoScoreTraj} 0.4.0](https://github.com/Abdelmoumene-Chetibi/OrthoScoreTraj): Dropout-orthogonal gene signature scoring and UMAP-free geodesic trajectory inference for single-cell RNA-seq, with an RcppArmadillo backend and donor-aware GAM dynamic gene testing.
-+ [mordew - Build, test and ship MCP servers as R packages](https://github.com/ThinkR-open/mordew)
++ [mordew - Build, test and ship MCP servers as R packages](https://github.com/ThinkR-open/mordew)
+
+![mordew - Build, test and ship MCP servers as R packages](https://raw.githubusercontent.com/rweekly/image/master/2026/W49/mordew-github_600.png)
 
 ### Updated Packages
 
@@ -142,6 +151,9 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 + [{shinyglass} 0.6.0](https://cran.r-project.org/package=shinyglass) - Liquid Glass themes for Shiny. This version adds a mouse-following shine on cards and buttons, a shrinking top bar on dashboards, glass sliders and progress bars, and a motion = FALSE switch.
 + [olsrr 0.7.1](https://blog.rsquaredacademy.com/posts/olsrr-0-7-1/) - corrected Breusch-Pagan (Holm), Cramér-von Mises and MSE/RMSE results, with before/after code for each fix.
 + [covr 4.0.0](https://www.jimhester.com/post/covr-4-0-0/) - faster coverage, experimental branch coverage, and coverage of Rust code and Shiny apps.
+
+![covr 4.0.0](https://raw.githubusercontent.com/rweekly/image/master/2026/W49/covr-benchmarks_600.png)
+
 + [{dbparser} 2.3.0](https://cran.r-project.org/package=dbparser): Drugs Databases Parser - [diffify](https://diffify.com/R/dbparser)
 + [Shiny for R 1.15](https://opensource.posit.co/blog/2026-11-23_shiny-r-1-15/)
 + [RcppDate 0.0.8: New Upstream](http://dirk.eddelbuettel.com/blog/2026/11/27#rcppdate_0.0.8)
