@@ -62,6 +62,8 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 + [A fixed mitochondrial cutoff can delete a cell type](https://pseudocount.com/posts/fixed-mitochondrial-cutoff/)
 + [LRT vs Wald in DESeq2: which question is tested?](https://pseudocount.com/posts/lrt-vs-wald-deseq2/)
 
++ [When 1,000 accounts stop being 1% of your data](https://gist.github.com/AndrewRober/597fd298f0ee0bd4c934117b980055e6) - Recalculate published follower shares in base R and compare fixed-count and proportional cutoffs.
+
 ### Resources
 
 + [Quantitative Genetics from Scratch in R: a free online book](https://tidyecology.com/book/)
