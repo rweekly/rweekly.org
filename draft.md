@@ -60,6 +60,8 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 <i>🔍 [Search on R-universe](https://r-universe.dev/search/) 🔍</i>
 
++ [vistributions 0.2.2](https://blog.rsquaredacademy.com/posts/vistributions-0-2-2/) - distribution plots whose captions, shaded regions and input checks agree with the exact probabilities.
+
 ### Videos and Podcasts
 
 + [Listen to the R-Weekly Highlights Podcast](https://serve.podhome.fm/r-weekly-highlights)
