@@ -34,6 +34,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### Tutorials
 
++ [Introducing ggpyramid - Population Pyramids as ggplot2 Layers](https://matanhakim.com/posts/2026-12-02-ggpyramid-0-1-0/) - ggpyramid 0.1.0 is on CRAN. It draws population pyramids from ordinary ggplot2 layers, so one plot can count records or sum tables, show shares, label its bars and compare two populations, and still be faceted and themed like any other ggplot.
 
 ### Resources
 
