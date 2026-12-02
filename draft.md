@@ -60,6 +60,8 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 <i>🔍 [Search on R-universe](https://r-universe.dev/search/) 🔍</i>
 
++ [parlayapiR 0.1.4](https://github.com/JacobiusMakes/parlayapiR/releases/tag/v0.1.4) clarifies how to select a UTC game date for historical odds and distinguish an empty response from a failed request.
+
 ### Videos and Podcasts
 
 + [Listen to the R-Weekly Highlights Podcast](https://serve.podhome.fm/r-weekly-highlights)
