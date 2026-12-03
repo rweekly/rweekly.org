@@ -34,6 +34,8 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### Tutorials
 
++ [Interpreting Machine Learning Models with SHAP Values in R](https://shap-uros2026.pyranhia.eu/) - Many machine learning models are accurate but opaque. This tutorial opens the black box with SHAP values: what they are, how they’re computed, and how to read them. With far more practice than theory.
+
 
 ### Resources
 
