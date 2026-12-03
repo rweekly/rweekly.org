@@ -96,6 +96,8 @@ Events in 3 Months:
 
 + [Weekly R Workshops for Ukraine](https://sites.google.com/view/dariia-mykhailyshyna/main/r-workshops-for-ukraine)
 
++ [Speed Demon II: an online hackathon to make base R fast, no Rcpp (29 Jan to 1 Feb 2027)](https://speeddemon.dev/2027/)
+
 ### Grants & Funding
 
 
