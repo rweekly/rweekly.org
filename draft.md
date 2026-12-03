@@ -60,7 +60,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 <i>🔍 [Search on R-universe](https://r-universe.dev/search/) 🔍</i>
 
-+ [parlayapiR 0.1.4](https://github.com/JacobiusMakes/parlayapiR/releases/tag/v0.1.4) clarifies how to select a UTC game date for historical odds and distinguish an empty response from a failed request.
++ [parlayapiR 0.1.6](https://github.com/JacobiusMakes/parlayapiR/releases/tag/v0.1.6) ships help for all 14 exported functions, including a worked example of converting American odds and guidance on selecting an archive date.
 
 ### Videos and Podcasts
 
