@@ -60,6 +60,8 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 <i>🔍 [Search on R-universe](https://r-universe.dev/search/) 🔍</i>
 
++ [parlayapiR 0.1.8](https://github.com/JacobiusMakes/parlayapiR/releases/tag/v0.1.8) includes an [offline basketball example](https://jacobiusmakes.github.io/parlayapiR/articles/line-shopping-and-devigging.html) that matches quotes by team and shows how the same price looks under two win-probability estimates.
+
 ### Videos and Podcasts
 
 + [Listen to the R-Weekly Highlights Podcast](https://serve.podhome.fm/r-weekly-highlights)
