@@ -60,6 +60,8 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 <i>🔍 [Search on R-universe](https://r-universe.dev/search/) 🔍</i>
 
++ [{gptr} 1.3.0](https://broccolito.github.io/gptr/) - LLM agents that work on the objects in your live R session, with Claude, OpenAI, Gemini, Ollama or a Claude Code or Codex login; typed decisions with probabilities, and agent calls recorded as R scripts you can replay without model calls.
+
 ### Videos and Podcasts
 
 + [Listen to the R-Weekly Highlights Podcast](https://serve.podhome.fm/r-weekly-highlights)
