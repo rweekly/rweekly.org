@@ -42,6 +42,8 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### New Packages
 
++ [{RChiSquare}](https://cran.r-project.org/package=RChiSquare) - Chi-square goodness-of-fit and two-sample tests in one, two and three dimensions, with a [paper on arXiv](https://arxiv.org/abs/2612.01655).
+
 <!-- <p class="added-hostname"><a href="https://rweekly.org/live" target="_blank" class="externalLink">📦 <i>Go Live for More New Pkgs</i> 📦</a></p> --> 
 <p class="added-hostname"><a href="https://dirk.eddelbuettel.com/cranberries/cran/new/" target="_blank" class="externalLink">📦 <i>Keep up to date wtih CRANberries</i> 📦</a></p>
 
