@@ -36,12 +36,15 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 + [Interpreting Machine Learning Models with SHAP Values in R](https://shap-uros2026.pyranhia.eu/) - Many machine learning models are accurate but opaque. This tutorial opens the black box with SHAP values: what they are, how they’re computed, and how to read them. With far more practice than theory.
 
++ [Introducing ggpyramid - Population Pyramids as ggplot2 Layers](https://matanhakim.com/posts/2026-12-02-ggpyramid-0-1-0/) - ggpyramid 0.1.0 is on CRAN. It draws population pyramids from ordinary ggplot2 layers, so one plot can count records or sum tables, show shares, label its bars and compare two populations, and still be faceted and themed like any other ggplot.
 
 ### Resources
 
 
 
 ### New Packages
+
++ [{RChiSquare}](https://cran.r-project.org/package=RChiSquare) - Chi-square goodness-of-fit and two-sample tests in one, two and three dimensions, with a [paper on arXiv](https://arxiv.org/abs/2612.01655).
 
 <!-- <p class="added-hostname"><a href="https://rweekly.org/live" target="_blank" class="externalLink">📦 <i>Go Live for More New Pkgs</i> 📦</a></p> --> 
 <p class="added-hostname"><a href="https://dirk.eddelbuettel.com/cranberries/cran/new/" target="_blank" class="externalLink">📦 <i>Keep up to date wtih CRANberries</i> 📦</a></p>
@@ -62,6 +65,9 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 <i>🔍 [Search on R-universe](https://r-universe.dev/search/) 🔍</i>
 
++ [parlayapiR 0.1.8](https://github.com/JacobiusMakes/parlayapiR/releases/tag/v0.1.8) includes an [offline basketball example](https://jacobiusmakes.github.io/parlayapiR/articles/line-shopping-and-devigging.html) that matches quotes by team and shows how the same price looks under two win-probability estimates.
++ [vistributions 0.2.2](https://blog.rsquaredacademy.com/posts/vistributions-0-2-2/) - distribution plots whose captions, shaded regions and input checks agree with the exact probabilities.
+
 ### Videos and Podcasts
 
 + [Listen to the R-Weekly Highlights Podcast](https://serve.podhome.fm/r-weekly-highlights)
@@ -73,6 +79,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### Shiny Apps
 
++ [firstR](https://firstr.dev) - A Shiny app to help you find your next open source issue to contribute to in R. Choose your topics and browse issues from big and small repos, each scored on how beginner-friendly it looks.
 
 
 ### R Internationally
