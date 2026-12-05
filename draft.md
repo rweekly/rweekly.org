@@ -34,9 +34,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### Tutorials
 
-+ [How imputation can distort a correlation](https://statharboranalytics.com/imputation-correlation): A reproducible base-R simulation showing why mean and median imputation can weaken a correlation, while deterministic regression imputation can make it look stronger without changing the fitted slope.
-
-+ [When 1,000 accounts stop being 1% of your data](https://gist.github.com/AndrewRober/597fd298f0ee0bd4c934117b980055e6) - Recalculate published follower shares in base R and compare fixed-count and proportional cutoffs.
++ [Introducing ggpyramid - Population Pyramids as ggplot2 Layers](https://matanhakim.com/posts/2026-12-02-ggpyramid-0-1-0/) - ggpyramid 0.1.0 is on CRAN. It draws population pyramids from ordinary ggplot2 layers, so one plot can count records or sum tables, show shares, label its bars and compare two populations, and still be faceted and themed like any other ggplot.
 
 ### Resources
 
