@@ -34,6 +34,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### Tutorials
 
++ [How imputation can distort a correlation](https://statharboranalytics.com/imputation-correlation): A reproducible base-R simulation showing why mean and median imputation can weaken a correlation, while deterministic regression imputation can make it look stronger without changing the fitted slope.
 
 ### Resources
 
