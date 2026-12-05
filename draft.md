@@ -80,7 +80,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### Shiny Apps
 
-+ [firstR](https://firstr.dev) - A Shiny app to help you find your next open source issue to contribute to in R. Choose your topics and browse issues from big and small repos, each scored on how beginner-friendly it looks.
++ [Hue R](https://j-ydi.github.io/Hue_R/) - Browser-based Shiny app (Shinylive) giving the RGB and HEX codes of every named R colour and 2,918 palettes, with colour vision simulation and a colour-blind check.
 
 
 ### R Internationally
