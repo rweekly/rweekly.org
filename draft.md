@@ -36,6 +36,8 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 + [How imputation can distort a correlation](https://statharboranalytics.com/imputation-correlation): A reproducible base-R simulation showing why mean and median imputation can weaken a correlation, while deterministic regression imputation can make it look stronger without changing the fitted slope.
 
++ [When 1,000 accounts stop being 1% of your data](https://gist.github.com/AndrewRober/597fd298f0ee0bd4c934117b980055e6) - Recalculate published follower shares in base R and compare fixed-count and proportional cutoffs.
+
 ### Resources
 
 
