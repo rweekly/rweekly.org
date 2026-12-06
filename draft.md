@@ -100,6 +100,8 @@ Updates from [R Core](http://developer.r-project.org/blosxom.cgi/R-devel/NEWS):
 
 Events in 3 Months:
 
++ [Speed Demon II: Golden Gate Grand Prix](https://speeddemon.dev/2027/?utm_source=rweekly): online optimisation hackathon, 29 January to 1 February 2027. GNU R is one of 26 languages (Rcpp, .C and .Call banned). Free, teams of 1 to 4, $2,000 in prizes.
+
 + [A list of R conferences and meetings](https://jumpingrivers.github.io/meetingsR/events.html)
 
 + [This week's local R-User and applied stats events](https://community.rstudio.com/c/irl)
