@@ -52,6 +52,7 @@ This week’s release was curated by [Ryo Nakagawara](https://bsky.app/profile/r
 <!-- <p class="added-hostname"><a href="https://rweekly.org/live" target="_blank" class="externalLink">📦 <i>Go Live for More New Pkgs</i> 📦</a></p> --> 
 <p class="added-hostname"><a href="https://dirk.eddelbuettel.com/cranberries/cran/new/" target="_blank" class="externalLink">📦 <i>Keep up to date wtih CRANberries</i> 📦</a></p>
 
++ [RGUI](https://github.com/jkatr2/RGUI) - Sublime Text package for Windows that sends R code to RGui: run the current line or selection, source the whole script or a selection so it stops at the first error, and copy a data frame to the clipboard for pasting into Excel.
 
 **CRAN**
 
