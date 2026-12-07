@@ -57,7 +57,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 
 ### Updated Packages
-
++ [{NetSimR} 0.4.0](https://github.com/NetSimAnalytics/NetSimR/releases/tag/v0.4.0): claims reserving, excess of loss reinsurance pricing and portfolio capital for non-life insurance, with six Shiny tools.
 <i>🔍 [Search on R-universe](https://r-universe.dev/search/) 🔍</i>
 
 ### Videos and Podcasts
@@ -70,7 +70,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 
 ### Shiny Apps
-
++ [Six actuarial Shiny apps that run in the browser with shinylive and webR](https://netsimr.netsimanalytics.com/articles/try-online.html)
 
 
 ### R Internationally
