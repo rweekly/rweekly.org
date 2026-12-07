@@ -34,6 +34,8 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### Tutorials
 
+* [_Inference, subgroup analysis, sample-size sensitivity, and missing-data imputation with **Prova**_](https://pglpm.github.io/prova/articles/intro.html): concrete, simple, and guided examples, using R's [_penguins_](https://cran.r-project.org/doc/manuals/r-release/packages/datasets/refman/datasets.html#penguins) dataset and the CRAN package [**Prova**](https://cran.r-project.org/package=prova), with a **nonparametric** approach that should make sense both to a classical statistician and to a Bayesian one.
+
 
 ### Resources
 
