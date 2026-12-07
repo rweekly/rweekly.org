@@ -34,6 +34,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### Tutorials
 
++ [Preserve CSV identifiers with leading zeros in R](https://spreadsheettoapp.ai/guides/r-csv-identifiers) - A base-R exercise with a downloadable CSV and script: default `read.csv()` import collapses `001` and `1`, while preserving identifiers as character avoids duplicate matches and wrong assignments.
 
 ### Resources
 
