@@ -18,7 +18,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### Insights
 
-
++ [You probably don’t care about Unix File Mode & octmode bitwise comparison but let’s talk about it anyway](https://colinfay.me/posts/octmode)
 
 ### R in the Real World
 
