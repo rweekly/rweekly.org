@@ -37,6 +37,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### Resources
 
++ [swash: Methodological Handbook](https://geowieland.github.io/swash_official/) - A comprehensive, freely accessible methodological handbook accompanying the R package swash. It explains the theoretical foundations and practical implementation of methods for analysing infectious disease dynamics, including the Swash-Backwash Model of the Single Epidemic Wave (Cliff & Haggett, 2006), epidemic growth models, Hawkes processes, breakpoint analysis and spatial statistics.
 
 
 ### New Packages
@@ -59,6 +60,9 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 ### Updated Packages
 
 <i>🔍 [Search on R-universe](https://r-universe.dev/search/) 🔍</i>
+
++ [swash 3.1.0](https://github.com/geowieland/swash_official) - Major redesign and extension of the health geography toolbox swash. Originally released in 2025, the R package underwent a major redesign and substantial functional expansion with version 3.0.0 (October 2026). The new architecture introduces a unified framework for infectious disease panel data (infpan), alongside expanded spatial statistical methods, mapping capabilities and epidemic growth analyses. Version 3.1.0 adds generalized growth models and extends spatial statistical functions for identifying epidemic clusters.
+
 
 ### Videos and Podcasts
 
