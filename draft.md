@@ -34,6 +34,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### Tutorials
 
++ [Data quality on the ISO/IEC 25012 model, without a data dictionary](https://halukdemirhan.com/writing/data-quality-without-a-data-dictionary/) - What datagrade measures from a bare table, what a few declared expectations add, and how it reports what changed between two deliveries of the same data.
 
 ### Resources
 
@@ -59,6 +60,8 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 ### Updated Packages
 
 <i>🔍 [Search on R-universe](https://r-universe.dev/search/) 🔍</i>
+
++ [datagrade 0.3.1](https://cran.r-project.org/package=datagrade) - ISO/IEC 25012 data quality assessment for tabular data, no data dictionary needed.
 
 ### Videos and Podcasts
 
