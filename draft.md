@@ -34,6 +34,8 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### Tutorials
 
++ [Data quality on the ISO/IEC 25012 model, without a data dictionary](https://halukdemirhan.com/writing/data-quality-without-a-data-dictionary/)
++ 
 + [_Inference, subgroup analysis, sample-size sensitivity, and missing-data imputation with **Prova**_](https://pglpm.github.io/prova/articles/intro.html)
 
 + [Preserve CSV identifiers with leading zeros in R](https://spreadsheettoapp.ai/guides/r-csv-identifiers) - A base-R exercise with a downloadable CSV and script: default `read.csv()` import collapses `001` and `1`, while preserving identifiers as character avoids duplicate matches and wrong assignments.
@@ -60,8 +62,11 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 
 ### Updated Packages
+
 + [{NetSimR} 0.4.0](https://github.com/NetSimAnalytics/NetSimR/releases/tag/v0.4.0): claims reserving, excess of loss reinsurance pricing and portfolio capital for non-life insurance, with six Shiny tools.
 <i>🔍 [Search on R-universe](https://r-universe.dev/search/) 🔍</i>
+
++ [datagrade 0.3.1](https://cran.r-project.org/package=datagrade) - ISO/IEC 25012 data quality assessment for tabular data, no data dictionary needed.
 
 ### Videos and Podcasts
 
