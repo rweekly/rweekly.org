@@ -55,6 +55,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 **GitHub or Bitbucket or GitLab**
 
++ [Quarto Synced Review brings source editing beside rendered HTML](https://fediwire.org/articles/quarto-synced-review-extension-20261206) - A [VS Code extension](https://github.com/achetverikov/quarto-synced-review) lets Quarto authors review prose alongside inline R code and jump from a rendered paragraph to its source.
 
 
 ### Updated Packages
