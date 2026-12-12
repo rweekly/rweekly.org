@@ -42,6 +42,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### Resources
 
++ [swash: Methodological Handbook](https://geowieland.github.io/swash_official/) - A comprehensive, freely accessible methodological handbook accompanying the R package swash.
 
 
 ### New Packages
@@ -66,6 +67,8 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 + [{NetSimR} 0.4.0](https://github.com/NetSimAnalytics/NetSimR/releases/tag/v0.4.0): claims reserving, excess of loss reinsurance pricing and portfolio capital for non-life insurance, with six Shiny tools.
 <i>🔍 [Search on R-universe](https://r-universe.dev/search/) 🔍</i>
 
++ [swash 3.1.0](https://github.com/geowieland/swash_official)
++ 
 + [datagrade 0.3.1](https://cran.r-project.org/package=datagrade) - ISO/IEC 25012 data quality assessment for tabular data, no data dictionary needed.
 
 ### Videos and Podcasts
