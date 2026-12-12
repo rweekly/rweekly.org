@@ -35,6 +35,8 @@ This week’s release was curated by Eric Nantz, with help from the R Weekly tea
 
 + [Conjuring Data](https://mikerspencer.com/blog/2026-12-11_ups/)
 
++ [How three games can flip a baseball forecast verdict in base R](https://jacobiusmakes.github.io/parlayapi-notebooks/mlb-score-bounds/)
+
 ### R in Organizations
 
 
