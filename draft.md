@@ -18,7 +18,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### Insights
 
-
++ [You probably don’t care about Unix File Mode & octmode bitwise comparison but let’s talk about it anyway](https://colinfay.me/posts/octmode)
 
 ### R in the Real World
 
@@ -34,8 +34,9 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### Tutorials
 
-* [_Inference, subgroup analysis, sample-size sensitivity, and missing-data imputation with **Prova**_](https://pglpm.github.io/prova/articles/intro.html): concrete, simple, and guided examples, using R's [_penguins_](https://cran.r-project.org/doc/manuals/r-release/packages/datasets/refman/datasets.html#penguins) dataset and the CRAN package [**Prova**](https://cran.r-project.org/package=prova), with a **nonparametric** approach that should make sense both to a classical statistician and to a Bayesian one.
++ [_Inference, subgroup analysis, sample-size sensitivity, and missing-data imputation with **Prova**_](https://pglpm.github.io/prova/articles/intro.html)
 
++ [Preserve CSV identifiers with leading zeros in R](https://spreadsheettoapp.ai/guides/r-csv-identifiers) - A base-R exercise with a downloadable CSV and script: default `read.csv()` import collapses `001` and `1`, while preserving identifiers as character avoids duplicate matches and wrong assignments.
 
 ### Resources
 
