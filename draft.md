@@ -53,6 +53,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 **CRAN**
 
++ [{ftfy} 0.1.0](https://cran.r-project.org/package=ftfy): Fixes Text for You: Repair Mojibake and Related Damage in Text - Turns garbled text such as "JÃ©rÃ´me" back into "Jérôme"; an R port of Robyn Speer's Python ftfy, with [documentation](https://epabarker.github.io/r-ftfy/).
 
 **Bioconductor**
 
