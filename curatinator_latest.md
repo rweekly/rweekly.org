@@ -1,37 +1,92 @@
 # RSS POSTS: ##
 
-+ [Some More Urban Atlas-Style Maps](https://kieranhealy.org/blog/archives/2026/12/07/some-more-urban-atlas-style-maps/)
-+ [Advent of 2026, Day 06 – T-SQL Math – Monte Carlo estimation of PI](https://tomaztsql.wordpress.com/2026/12/06/advent-of-2026-day-06-t-sql-math-monte-carlo-estimation-of-pi/)
 + [Visualising your Strava Activities with Python](https://www.jumpingrivers.com/blog/visualisation-strava-python/)
 + [Updating posterior sampling code for gratia 0.12.1](https://fromthebottomoftheheap.net/2026/12/08/gratia-sampling-migration/)
 + [Can LLMs write poetry?](https://delicate-pegasus-aac583.netlify.app/posts/can-llm-write-poetry.html)
++ [Extending CPMs with Y-Dependent Effects](https://www.fharrell.com/post/ecpm/)
 + [2026 in Review: Building the Future of R and Open Source through Human Connection & Contribution](https://r-consortium.org/posts/2026-in-review-human-connection-contribution/)
 + [#061: Talk + Video ‘Agentic Programming with Local Models’](http://dirk.eddelbuettel.com/blog/2026/12/11#061_programming_with_local_models)
 + [RcppDate 0.0.9 on CRAN: Small Fix](http://dirk.eddelbuettel.com/blog/2026/12/07#rcppdate_0.0.9)
 + [Third Cohort of the rOpenSci Champions Program: Project Summary](https://ropensci.org/blog/2026/12/10/champions-program-projects-cohort3/)
-+ [A prediction-domain adaptive approach to spatial machine learning model evaluation](https://jakubnowosad.com/posts/2026-12-06-predictiondomain-bp1/)
 + [AIPW -> DML -> calibrated DML: My Scratchpad -> Messy Notes](https://www.kenkoonwong.com/blog/dml/)
 + [A Simple Model illustrating Patient-Centric Cost-Effectiveness Analysis](https://rworks.dev/posts/patient-centric-ce/)
 + [chromote 0.6.0](https://opensource.posit.co/blog/2026-12-12_chromote-0-6-0/)
 + [We can have it all: Updates on text rendering in R](https://opensource.posit.co/blog/2026-12-10_text-rendering-updates/)
 + [Post-publication peer-review with AI](https://blog.stephenturner.us/p/post-publication-peer-review-with-ai)
 + [AI + Medical Research in 90 Seconds](https://blog.stephenturner.us/p/ai-medical-research-in-90-seconds)
-+ [Agent Skill: Citation Checker](https://blog.stephenturner.us/p/citation-checker-skill)
 + [`lematizador`: reduce palabras del español a su forma base](https://bastianolea.rbind.io/blog/lematizador/)
 + [Analizar texto desde archivos PDF con R](https://bastianolea.rbind.io/blog/2026-06-11/)
 + [What’s New in R: December 7, 2026](https://rfortherestofus.com/2026/12/whats-new-in-r-december-7-2026)
-+ [ TidyTuesday 2026/49 ](https://karaman.is/blog/2026/12/tidytuesday-2026-49)
 
 
 
 # CRANberries UPDATED: ##
 
-+ [{fgof} 0.3-0](https://cran.r-project.org/package=fgof): Fast Goodness-of-Fit Test - [diffify](https://diffify.com/R/fgof)
-+ [{clarabel} 0.11.3](https://cran.r-project.org/package=clarabel): Interior Point Conic Optimization Solver - [diffify](https://diffify.com/R/clarabel)
-+ [{MECfda} 0.2.1](https://cran.r-project.org/package=MECfda): Scalar-on-Function Regression with Measurement Error Correction - [diffify](https://diffify.com/R/MECfda)
-+ [{chromote} 0.5.1](https://cran.r-project.org/package=chromote): Headless Chrome Web Browser Interface - [diffify](https://diffify.com/R/chromote)
-+ [{httk} 3.0.0](https://cran.r-project.org/package=httk): High-Throughput Toxicokinetics - [diffify](https://diffify.com/R/httk)
-+ [{aiEvalR} 0.1.0](https://cran.r-project.org/package=aiEvalR): Statistical and Psychometric Evaluation of AI Systems - [diffify](https://diffify.com/R/aiEvalR)
++ [{TestGenerator} 0.8.0](https://cran.r-project.org/package=TestGenerator): Integration Unit Tests for Pharmacoepidemiological Studies - [diffify](https://diffify.com/R/TestGenerator)
++ [{rvolleydata} 2.0.0](https://cran.r-project.org/package=rvolleydata): Extract Data from Professional Volleyball Leagues in North
+America - [diffify](https://diffify.com/R/rvolleydata)
++ [{statease} 1.4.0](https://cran.r-project.org/package=statease): Simplified Statistical Analysis with Plain-English
+Interpretation - [diffify](https://diffify.com/R/statease)
++ [{nfl4th} 1.0.7](https://cran.r-project.org/package=nfl4th): Functions to Calculate Optimal Fourth Down Decisions in the
+National Football League - [diffify](https://diffify.com/R/nfl4th)
++ [{rvtk} 0.3.0](https://cran.r-project.org/package=rvtk): Bindings for the Visualization Toolkit ('VTK') - [diffify](https://diffify.com/R/rvtk)
++ [{qol} 1.3.6](https://cran.r-project.org/package=qol): Powerful 'SAS' Inspired Concepts for more Efficient Bigger
+Outputs - [diffify](https://diffify.com/R/qol)
++ [{electionsBR} 0.5.0](https://cran.r-project.org/package=electionsBR): R Functions to Download and Clean Brazilian Electoral Data - [diffify](https://diffify.com/R/electionsBR)
++ [{falsifyr} 1.0.0](https://cran.r-project.org/package=falsifyr): Adversarial Robustness Attacks for Statistical Claims - [diffify](https://diffify.com/R/falsifyr)
++ [{phylosem} 1.1.4](https://cran.r-project.org/package=phylosem): Phylogenetic Structural Equation Model - [diffify](https://diffify.com/R/phylosem)
++ [{enhancer} 1.1.2](https://cran.r-project.org/package=enhancer): Mixed-Effects Models Enhancing Functions - [diffify](https://diffify.com/R/enhancer)
++ [{DLMtool} 6.0.7](https://cran.r-project.org/package=DLMtool): Data-Limited Methods Toolkit - [diffify](https://diffify.com/R/DLMtool)
++ [{survlearning} 0.3.5](https://cran.r-project.org/package=survlearning): Unified Statistical Learning for Survival and Reliability - [diffify](https://diffify.com/R/survlearning)
++ [{dsFedAteClient} 0.1.2](https://cran.r-project.org/package=dsFedAteClient): Federated Average Treatment Effect Estimation Across Studies - [diffify](https://diffify.com/R/dsFedAteClient)
++ [{sommer} 4.5.27](https://cran.r-project.org/package=sommer): Solving Mixed Model Equations in R - [diffify](https://diffify.com/R/sommer)
++ [{pye} 0.1.0](https://cran.r-project.org/package=pye): Penalized Youden Index Estimator - [diffify](https://diffify.com/R/pye)
++ [{nflseedR} 2.0.2](https://cran.r-project.org/package=nflseedR): Functions to Efficiently Simulate and Evaluate NFL Seasons - [diffify](https://diffify.com/R/nflseedR)
++ [{migraph} 1.7.2](https://cran.r-project.org/package=migraph): Inferential Methods for Multimodal and Other Networks - [diffify](https://diffify.com/R/migraph)
++ [{mboost} 2.9-14](https://cran.r-project.org/package=mboost): Model-Based Boosting - [diffify](https://diffify.com/R/mboost)
++ [{httkexamples} 0.0.1](https://cran.r-project.org/package=httkexamples): High-Throughput Toxicokinetics Examples - [diffify](https://diffify.com/R/httkexamples)
++ [{EDI} 1.0.2](https://cran.r-project.org/package=EDI): Experimental Design and Inference - [diffify](https://diffify.com/R/EDI)
++ [{data4health} 0.1.1](https://cran.r-project.org/package=data4health): A Practical Workflow for Health Data Wrangling - [diffify](https://diffify.com/R/data4health)
++ [{PatientLevelPrediction} 6.7.1](https://cran.r-project.org/package=PatientLevelPrediction): Develop Clinical Prediction Models Using the Common Data Model - [diffify](https://diffify.com/R/PatientLevelPrediction)
++ [{ndi} 0.2.2](https://cran.r-project.org/package=ndi): Neighborhood Deprivation Indices - [diffify](https://diffify.com/R/ndi)
++ [{BayesianTools} 0.1.9](https://cran.r-project.org/package=BayesianTools): General-Purpose MCMC and SMC Samplers and Tools for Bayesian
+Statistics - [diffify](https://diffify.com/R/BayesianTools)
++ [{tarpolyglot} 0.3.0](https://cran.r-project.org/package=tarpolyglot): Run 'Python', 'Julia', 'Rust', and 'C++' Inside 'targets'
+Pipeline Steps - [diffify](https://diffify.com/R/tarpolyglot)
++ [{MortalityTables} 2.0.5](https://cran.r-project.org/package=MortalityTables): A Framework for Various Types of Mortality / Life Tables - [diffify](https://diffify.com/R/MortalityTables)
++ [{DynNom} 5.1](https://cran.r-project.org/package=DynNom): Visualising Statistical Models using Dynamic Nomograms - [diffify](https://diffify.com/R/DynNom)
++ [{swash} 3.1.0](https://cran.r-project.org/package=swash): Health Geography Toolbox for Model-Based Analysis of Infections
+Panel Data - [diffify](https://diffify.com/R/swash)
++ [{nowcast} 0.1.0](https://cran.r-project.org/package=nowcast): Economic Nowcasting with Bridge Equations and Real-Time
+Evaluation - [diffify](https://diffify.com/R/nowcast)
++ [{ivcheck} 0.1.2](https://cran.r-project.org/package=ivcheck): Tests for Instrumental Variable Validity - [diffify](https://diffify.com/R/ivcheck)
++ [{MLE} 2.1](https://cran.r-project.org/package=MLE): Maximum Likelihood Estimation of Various Univariate and
+Multivariate Distributions - [diffify](https://diffify.com/R/MLE)
++ [{harmonydata} 0.3.2](https://cran.r-project.org/package=harmonydata): R Library for 'Harmony' - [diffify](https://diffify.com/R/harmonydata)
++ [{f1pits} 1.4.1](https://cran.r-project.org/package=f1pits): F1 Pit Stop Analysis - [diffify](https://diffify.com/R/f1pits)
++ [{tidyindex} 0.2.0](https://cran.r-project.org/package=tidyindex): A Tidy Data Pipeline to Construct, Compare, and Analyse Indexes - [diffify](https://diffify.com/R/tidyindex)
++ [{RcppCGAL} 6.2.1.2](https://cran.r-project.org/package=RcppCGAL): 'Rcpp' Integration for 'CGAL' - [diffify](https://diffify.com/R/RcppCGAL)
++ [{NNS} 14.3.1](https://cran.r-project.org/package=NNS): Nonlinear Nonparametric Statistics - [diffify](https://diffify.com/R/NNS)
++ [{geneset} 1.0.0](https://cran.r-project.org/package=geneset): Get Gene Sets for Gene Enrichment Analysis - [diffify](https://diffify.com/R/geneset)
++ [{rpanelrev} 1.1.0](https://cran.r-project.org/package=rpanelrev): Reverse the Order of Values of Time Series and Multidimensional
+Panels - [diffify](https://diffify.com/R/rpanelrev)
++ [{rpanelauto} 1.1.0](https://cran.r-project.org/package=rpanelauto): Perform Automatic Estimation on Time Series in Multidimensional
+Panels - [diffify](https://diffify.com/R/rpanelauto)
++ [{qshap} 3.1.0](https://cran.r-project.org/package=qshap): Fast Calculation of Feature Contributions in Boosting Trees - [diffify](https://diffify.com/R/qshap)
++ [{meddra.read} 0.1.0](https://cran.r-project.org/package=meddra.read): Load and Use 'MedDRA' Data for Clinical Trials - [diffify](https://diffify.com/R/meddra.read)
++ [{important} 0.2.2](https://cran.r-project.org/package=important): Supervised Feature Selection - [diffify](https://diffify.com/R/important)
++ [{hdftsa} 1.2](https://cran.r-project.org/package=hdftsa): High-Dimensional Functional Time Series Analysis - [diffify](https://diffify.com/R/hdftsa)
++ [{chebpol} 3.0.0](https://cran.r-project.org/package=chebpol): Multivariate Interpolation - [diffify](https://diffify.com/R/chebpol)
++ [{vpc} 1.3.11](https://cran.r-project.org/package=vpc): Create Visual Predictive Checks - [diffify](https://diffify.com/R/vpc)
++ [{enmSdmX} 1.2.14](https://cran.r-project.org/package=enmSdmX): Species Distribution Modeling and Ecological Niche Modeling - [diffify](https://diffify.com/R/enmSdmX)
++ [{villager} 2.1.0](https://cran.r-project.org/package=villager): A Framework for Designing and Running Agent Based Models - [diffify](https://diffify.com/R/villager)
++ [{unigd} 1.0.0](https://cran.r-project.org/package=unigd): Universal Graphics Device - [diffify](https://diffify.com/R/unigd)
++ [{fgof} 0.3-1](https://cran.r-project.org/package=fgof): Fast Goodness-of-Fit Test - [diffify](https://diffify.com/R/fgof)
++ [{clarabel} 0.11.4](https://cran.r-project.org/package=clarabel): Interior Point Conic Optimization Solver - [diffify](https://diffify.com/R/clarabel)
++ [{MECfda} 0.3.0](https://cran.r-project.org/package=MECfda): Scalar-on-Function Regression with Measurement Error Correction - [diffify](https://diffify.com/R/MECfda)
++ [{chromote} 0.6.0](https://cran.r-project.org/package=chromote): Headless Chrome Web Browser Interface - [diffify](https://diffify.com/R/chromote)
++ [{httk} 3.0.1](https://cran.r-project.org/package=httk): High-Throughput Toxicokinetics - [diffify](https://diffify.com/R/httk)
++ [{aiEvalR} 0.2.0](https://cran.r-project.org/package=aiEvalR): Statistical and Psychometric Evaluation of AI Systems - [diffify](https://diffify.com/R/aiEvalR)
 + [{gsDesignNB} 1.0.0](https://cran.r-project.org/package=gsDesignNB): Sample Size and Simulation for Negative Binomial Outcomes - [diffify](https://diffify.com/R/gsDesignNB)
 + [{orderly} 2.0.5](https://cran.r-project.org/package=orderly): Lightweight Reproducible Reporting - [diffify](https://diffify.com/R/orderly)
 + [{argoFloats} 1.0.11](https://cran.r-project.org/package=argoFloats): Analysis of Oceanographic Argo Floats - [diffify](https://diffify.com/R/argoFloats)
@@ -101,7 +156,6 @@ Models - [diffify](https://diffify.com/R/ProfileGLMM)
 + [{SimDesign} 2.29](https://cran.r-project.org/package=SimDesign): Structure for Organizing Monte Carlo Simulation Designs - [diffify](https://diffify.com/R/SimDesign)
 + [{reproducible} 3.3.0](https://cran.r-project.org/package=reproducible): Enhance Reproducibility of R Code - [diffify](https://diffify.com/R/reproducible)
 + [{rcartocolor} 2.2.0](https://cran.r-project.org/package=rcartocolor): 'CARTOColors' Palettes - [diffify](https://diffify.com/R/rcartocolor)
-+ [{NNS} 14.3](https://cran.r-project.org/package=NNS): Nonlinear Nonparametric Statistics - [diffify](https://diffify.com/R/NNS)
 + [{lidR} 4.3.4](https://cran.r-project.org/package=lidR): Airborne Point Cloud Data Manipulation and Visualization for
 Forestry Applications - [diffify](https://diffify.com/R/lidR)
 + [{lbfgs} 1.2.4](https://cran.r-project.org/package=lbfgs): Limited-Memory BFGS Optimization - [diffify](https://diffify.com/R/lbfgs)
@@ -194,145 +248,16 @@ live package maintenance, etc - [diffify](https://diffify.com/R/mvbutils)
 + [{missSBM} 1.2.1](https://cran.r-project.org/package=missSBM): Handling Missing Data in Stochastic Block Models - [diffify](https://diffify.com/R/missSBM)
 + [{madrat} 3.46.1](https://cran.r-project.org/package=madrat): May All Data be Reproducible and Transparent (MADRaT) * - [diffify](https://diffify.com/R/madrat)
 + [{LTFHPlus} 2.2.1](https://cran.r-project.org/package=LTFHPlus): Implementation of LT-FH++ - [diffify](https://diffify.com/R/LTFHPlus)
-+ [{irw} 1.5.0](https://cran.r-project.org/package=irw): Access and Analyze Data from the Item Response Warehouse - [diffify](https://diffify.com/R/irw)
-+ [{heimdall} 1.5.747](https://cran.r-project.org/package=heimdall): Drift Adaptable Models - [diffify](https://diffify.com/R/heimdall)
-+ [{jpeg} 0.1-12](https://cran.r-project.org/package=jpeg): Read and write JPEG images - [diffify](https://diffify.com/R/jpeg)
-+ [{IsoSpecR} 2.6.2](https://cran.r-project.org/package=IsoSpecR): The IsoSpec Algorithm - [diffify](https://diffify.com/R/IsoSpecR)
-+ [{IRTC} 1.1.2](https://cran.r-project.org/package=IRTC): Marginal Maximum Likelihood Estimation for Item Response Models - [diffify](https://diffify.com/R/IRTC)
-+ [{icardaFIGSr} 2.0.0](https://cran.r-project.org/package=icardaFIGSr): Subsetting Using Focused Identification of the Germplasm
-Strategy (FIGS) - [diffify](https://diffify.com/R/icardaFIGSr)
-+ [{greybox} 2.0.12](https://cran.r-project.org/package=greybox): Toolbox for Model Building and Forecasting - [diffify](https://diffify.com/R/greybox)
-+ [{gofigR} 2.1.0](https://cran.r-project.org/package=gofigR): Client for 'GoFigr.io' - [diffify](https://diffify.com/R/gofigR)
-+ [{ggfun} 0.2.3](https://cran.r-project.org/package=ggfun): Miscellaneous Functions for 'ggplot2' - [diffify](https://diffify.com/R/ggfun)
-+ [{enrichit} 0.2.8](https://cran.r-project.org/package=enrichit): 'C++' Implementations of Functional Enrichment Analysis - [diffify](https://diffify.com/R/enrichit)
-+ [{CBTF} 0.8.0](https://cran.r-project.org/package=CBTF): Caught by the Fuzz! - A Minimalistic Fuzz-Test Runner - [diffify](https://diffify.com/R/CBTF)
-+ [{bipartite} 3.0](https://cran.r-project.org/package=bipartite): Visualising Bipartite Networks and Calculating Some (Ecological)
-Indices - [diffify](https://diffify.com/R/bipartite)
-+ [{audio} 0.1-13](https://cran.r-project.org/package=audio): Audio Interface for R - [diffify](https://diffify.com/R/audio)
-+ [{plotdap} 1.3.0](https://cran.r-project.org/package=plotdap): Easily Visualize Data from 'ERDDAP™' Servers via the 'rerddap'
-Package - [diffify](https://diffify.com/R/plotdap)
-+ [{pixr} 0.1.2](https://cran.r-project.org/package=pixr): Access Brazilian Central Bank 'PIX' Open Data 'API' - [diffify](https://diffify.com/R/pixr)
-+ [{gllvmTMB} 0.9.1](https://cran.r-project.org/package=gllvmTMB): Generalised Linear Latent Variable Models - [diffify](https://diffify.com/R/gllvmTMB)
-+ [{nlpsem} 1.0.1](https://cran.r-project.org/package=nlpsem): Nonlinear Longitudinal Process in Structural Equation Modeling - [diffify](https://diffify.com/R/nlpsem)
-+ [{nycOpenData} 0.2.4](https://cran.r-project.org/package=nycOpenData): A Lightweight Interface to NYC Open Data APIs - [diffify](https://diffify.com/R/nycOpenData)
-+ [{metapack} 0.3.1](https://cran.r-project.org/package=metapack): Bayesian Meta-Analysis and Network Meta-Analysis - [diffify](https://diffify.com/R/metapack)
-+ [{KernelICA} 2.1.0](https://cran.r-project.org/package=KernelICA): Kernel Independent Component Analysis - [diffify](https://diffify.com/R/KernelICA)
-+ [{cppally} 1.3.0](https://cran.r-project.org/package=cppally): A 'C++20' API for R - [diffify](https://diffify.com/R/cppally)
-+ [{BIGDAWG} 3.1.1](https://cran.r-project.org/package=BIGDAWG): Case-Cotrol Analysis of Multi-Allelic Loci - [diffify](https://diffify.com/R/BIGDAWG)
-+ [{TestREnlme} 0.2.0](https://cran.r-project.org/package=TestREnlme): Nonparametric Tests for Random Effects in Linear and Nonlinear
-Mixed-Effects Models - [diffify](https://diffify.com/R/TestREnlme)
-+ [{pobecu} 0.4.0](https://cran.r-project.org/package=pobecu): Population of Ecuador by Province, Canton and Parish (Población
-del Ecuador por Provincia, Cantón y Parroquia) - [diffify](https://diffify.com/R/pobecu)
-+ [{pmartR} 2.5.2](https://cran.r-project.org/package=pmartR): Panomics Marketplace - Quality Control and Statistical Analysis
-for Panomics Data - [diffify](https://diffify.com/R/pmartR)
-+ [{oddsapiio} 0.2.2](https://cran.r-project.org/package=oddsapiio): Client for the 'Odds-API.io' Sports Betting Odds API - [diffify](https://diffify.com/R/oddsapiio)
-+ [{rLakeHabitat} 1.0.4](https://cran.r-project.org/package=rLakeHabitat): Interpolate Bathymetry and Quantify Physical Aquatic Habitat - [diffify](https://diffify.com/R/rLakeHabitat)
-+ [{IGPFrailty} 0.1.1](https://cran.r-project.org/package=IGPFrailty): Inverse Gaussian Process Degradation Models with Frailty - [diffify](https://diffify.com/R/IGPFrailty)
-+ [{graphicalMCP} 0.3.1](https://cran.r-project.org/package=graphicalMCP): Graphical Multiple Comparison Procedures - [diffify](https://diffify.com/R/graphicalMCP)
-+ [{forecastHybrid} 5.1.22](https://cran.r-project.org/package=forecastHybrid): Convenient Functions for Ensemble Time Series Forecasts - [diffify](https://diffify.com/R/forecastHybrid)
-+ [{spatsoc} 0.2.14](https://cran.r-project.org/package=spatsoc): Group Animal Relocation Data by Spatial and Temporal
-Relationship and Measure Intragroup Social Dynamics - [diffify](https://diffify.com/R/spatsoc)
-+ [{Require} 2.2.0](https://cran.r-project.org/package=Require): Installing and Loading R Packages for Reproducible Workflows - [diffify](https://diffify.com/R/Require)
-+ [{qspquest} 0.1.2](https://cran.r-project.org/package=qspquest): Pharmacology Model Simulation and Bounded Estimation - [diffify](https://diffify.com/R/qspquest)
-+ [{gsDesign} 4.0.0](https://cran.r-project.org/package=gsDesign): Group Sequential Design - [diffify](https://diffify.com/R/gsDesign)
-+ [{sbom} 0.1.1](https://cran.r-project.org/package=sbom): Create, Read and Validate Software Bills of Materials - [diffify](https://diffify.com/R/sbom)
-+ [{reapeR} 0.2.1](https://cran.r-project.org/package=reapeR): Interface to the 'REAPER' Library - [diffify](https://diffify.com/R/reapeR)
-+ [{rChEA3} 1.0.2](https://cran.r-project.org/package=rChEA3): R Client for the 'ChEA3' Transcription Factor Enrichment API - [diffify](https://diffify.com/R/rChEA3)
-+ [{openxlsx2} 1.32](https://cran.r-project.org/package=openxlsx2): Read, Write and Edit 'xlsx' Files - [diffify](https://diffify.com/R/openxlsx2)
-+ [{BDgraph} 2.75](https://cran.r-project.org/package=BDgraph): Bayesian Structure Learning in Graphical Models using
-Birth-Death MCMC - [diffify](https://diffify.com/R/BDgraph)
-+ [{Rfssa} 3.2.1](https://cran.r-project.org/package=Rfssa): Functional Singular Spectrum Analysis - [diffify](https://diffify.com/R/Rfssa)
-+ [{Gtheory4LLM} 1.0.1](https://cran.r-project.org/package=Gtheory4LLM): Generalizability Theory for LLM Subjective Tasks - [diffify](https://diffify.com/R/Gtheory4LLM)
-+ [{encharter} 0.14](https://cran.r-project.org/package=encharter): Enhanced Office Open XML Charting for 'openxlsx2' - [diffify](https://diffify.com/R/encharter)
-+ [{AHPGaussian} 0.2.0](https://cran.r-project.org/package=AHPGaussian): New Multicriteria Method: AHPGaussian - [diffify](https://diffify.com/R/AHPGaussian)
-+ [{washr} 1.3.1](https://cran.r-project.org/package=washr): Publication Toolkit for Water, Sanitation and Hygiene (WASH)
-Data - [diffify](https://diffify.com/R/washr)
-+ [{JPSurv} 3.1.0](https://cran.r-project.org/package=JPSurv): Joinpoint Model for Relative and Cause-Specific Survival - [diffify](https://diffify.com/R/JPSurv)
-+ [{imf.data} 0.3.0](https://cran.r-project.org/package=imf.data): An Interface to IMF (International Monetary Fund) Data - [diffify](https://diffify.com/R/imf.data)
 
 
 
 # CRANberries NEW: ##
 
 
-+ [{pons} 0.1.1](https://cran.r-project.org/package=pons): Interface to Microsoft Word and Excel
-+ [{spikedGLHT} 0.1.0](https://cran.r-project.org/package=spikedGLHT): General Linear Hypothesis Tests with Spiked Noise Covariance
-+ [{ontlr} 1.1.0](https://cran.r-project.org/package=ontlr): Access Brazil's National Transport and Logistics Observatory
-Data
-+ [{MTIT} 1.0.0](https://cran.r-project.org/package=MTIT): Maximum Tail Information Test for Goodness-of-Fit
-+ [{mediawall} 0.1.0](https://cran.r-project.org/package=mediawall): Geometry for TV Mounting and Media Wall Planning
-+ [{komparedf} 0.1.0](https://cran.r-project.org/package=komparedf): Compare Data Frames Diagnostically
-+ [{SMORE} 0.2.0](https://cran.r-project.org/package=SMORE): Joint Dimension Reduction and Cell Population Discovery on
-Single-Cell Methylome Data
-+ [{imisr} 0.1.0](https://cran.r-project.org/package=imisr): Incremental Mixture Importance Sampling
-+ [{zuid} 0.1.0](https://cran.r-project.org/package=zuid): Universally Unique Identifiers, Their Encodings and Their Kin
-+ [{shadshiny} 0.4.0](https://cran.r-project.org/package=shadshiny): 'shadcn/ui' Components for 'Shiny'
-+ [{RResult} 0.1.1](https://cran.r-project.org/package=RResult): Live Interactive Inspection of 'R' Objects
-+ [{muxpack} 0.1.0](https://cran.r-project.org/package=muxpack): Import Network Data from Multiplex Network Packages ('MuxPack')
-+ [{introTree} 0.1.0](https://cran.r-project.org/package=introTree): Tree-Aware Filtering of D-Statistic Tables
-+ [{greenAlgoR} 0.3.0](https://cran.r-project.org/package=greenAlgoR): Carbon Footprint Estimation for 'R' Computations
-+ [{ggswim} 0.1.0](https://cran.r-project.org/package=ggswim): Create Swimmer Plots with 'ggplot2'
-+ [{clusterTrack} 0.1.5](https://cran.r-project.org/package=clusterTrack): Spatiotemporal Clustering of Animal Telemetry Tracks
-+ [{rquasar} 0.1.0](https://cran.r-project.org/package=rquasar): Survey Microdata to Publication Tables with a 'Rust' Backend
-+ [{bloomr} 0.1.0](https://cran.r-project.org/package=bloomr): Interactive Hierarchical Geographic Bloom Maps
-+ [{winpipe} 0.1.0](https://cran.r-project.org/package=winpipe): Interface to Windows Named Pipes
-+ [{WeGrowHealthR} 1.0.1](https://cran.r-project.org/package=WeGrowHealthR): Child Growth Data Analysis, Modelling and Reproducible Workflows
-+ [{TALBAS} 0.0.0.2](https://cran.r-project.org/package=TALBAS): Sorption and Desorption Isotherms with Probabilistic Inference
-+ [{sdmxlite} 0.3.0](https://cran.r-project.org/package=sdmxlite): Lightweight Client for 'SDMX' Web Services
-+ [{regdisagg} 0.1.0](https://cran.r-project.org/package=regdisagg): Coherent Spatio-Temporal Disaggregation of Regional Accounts
-+ [{rcupp} 0.0.2](https://cran.r-project.org/package=rcupp): 'Rcpp' Bridge to a Fixed 'CUDA' GPU Operator Library
-+ [{qccps} 0.1.1](https://cran.r-project.org/package=qccps): Quality Control Charts for Positively Skewed Variables
-+ [{promis2eq5d} 0.1.1](https://cran.r-project.org/package=promis2eq5d): Map 'PROMIS' Profiles to 'EQ-5D' Utilities with Uncertainty
-+ [{peruflora} 0.1.0](https://cran.r-project.org/package=peruflora): Integrate Peruvian Flora Taxonomy and Conservation Sources
-+ [{OWEAdesign} 0.6.0](https://cran.r-project.org/package=OWEAdesign): Optimal Weights Exchange Algorithm for Approximate Optimal
-Designs
-+ [{openCHAID} 0.2.0](https://cran.r-project.org/package=openCHAID): CHAID and Exhaustive CHAID Trees Validated Against 'IBM SPSS
-Statistics'
-+ [{multimod} 0.6.0](https://cran.r-project.org/package=multimod): Define and Render Mathematical Models Across Modeling Languages
-+ [{monocombo} 0.1.0](https://cran.r-project.org/package=monocombo): Mono-Combo Seamless Clinical Trial Design, Simulation, and
-Analysis
-+ [{InkAgro} 0.1.0](https://cran.r-project.org/package=InkAgro): Automated Analysis of Agricultural Field Experiments in Spanish
-+ [{infernet} 0.7.0](https://cran.r-project.org/package=infernet): Inferential Models for Many Different Types of Networks
-+ [{GradBoostR} 0.1.0](https://cran.r-project.org/package=GradBoostR): Gradient Boosting, Random Forests, and Neural Networks
-+ [{graceDR} 0.1.0](https://cran.r-project.org/package=graceDR): Dynamic Covariate-Adaptive Randomization for Clinical Trials
-+ [{goedel} 0.2.0](https://cran.r-project.org/package=goedel): Arithmetic Syntax, Metamathematics and Explicit Proof Checking
-+ [{forgeX} 1.0.0](https://cran.r-project.org/package=forgeX): Fast Oblique Random Forests via HSIC, Convex Hull, and
-Perceptron Splitting
-+ [{fastrel} 1.0.0](https://cran.r-project.org/package=fastrel): Fast Relatedness, Relationship and Kinship Matrices from
-Pedigrees
-+ [{eulob} 0.2.1](https://cran.r-project.org/package=eulob): European Union Lobbying Organizations Database
-+ [{enrichedrf} 0.1.0](https://cran.r-project.org/package=enrichedrf): Enriched Random Forests with Test-Based and Conditional Feature
-Weighting
-+ [{DistrViz} 1.0.0](https://cran.r-project.org/package=DistrViz): Green Eyes, Flower Plots and Heatmaps for Distributional Data
-+ [{dialtone} 0.1.0](https://cran.r-project.org/package=dialtone): Parse, Validate and Format Phone Numbers
-+ [{dazdiff} 0.1.0](https://cran.r-project.org/package=dazdiff): Value-by-Value Comparison of Two Tables
-+ [{banrepstats} 1.1.0](https://cran.r-project.org/package=banrepstats): Access Economic Statistics from Colombia's Central Bank
-+ [{anovakit} 0.1.0](https://cran.r-project.org/package=anovakit): ANOVA Workflows with Assumption Checks and Effect Sizes
-+ [{topicsovertime} 0.1.0](https://cran.r-project.org/package=topicsovertime): Topics over Time: A Continuous-Time Topic Model
-+ [{TeachFreeSortR} 0.1.0](https://cran.r-project.org/package=TeachFreeSortR): Teaching Tools for Free-Sorting Data Analysis
-+ [{sustainas} 0.1.2](https://cran.r-project.org/package=sustainas): Sustainability Analysis for Fisheries and Livelihood Assessment
-+ [{stepFMR} 1.0.0](https://cran.r-project.org/package=stepFMR): Finite Mixture Regression with Variable and Effect-Type
-Selection
-+ [{luxR} 0.2.0](https://cran.r-project.org/package=luxR): Underwater Light and Aquatic Visual Ecology
-+ [{jointjs} 0.0.1](https://cran.r-project.org/package=jointjs): Interactive 'JointJS' Diagrams
-+ [{indiaFisheries} 0.1.0](https://cran.r-project.org/package=indiaFisheries): Historical Marine Fisheries Landings Data for India
-+ [{ftfy} 0.1.0](https://cran.r-project.org/package=ftfy): Fixes Text for You: Repair Mojibake and Related Damage in Text
-+ [{emeans} 0.1.0](https://cran.r-project.org/package=emeans): Mini-Batch k-Means Clustering by e-Means
-+ [{eansearch} 1.0.0](https://cran.r-project.org/package=eansearch): EAN, UPC and ISBN Lookup and Validation via the 'EAN-Search.org'
-API
-+ [{tidystata} 0.4.3](https://cran.r-project.org/package=tidystata): Data Exploration and Preparation Inspired by 'Stata'
-+ [{sharedimp} 0.1.0](https://cran.r-project.org/package=sharedimp): Shared Predictive Importance via Fold-Internal Residualization
-+ [{idcheck} 0.1.0](https://cran.r-project.org/package=idcheck): Validate Identity Numbers and Check Digits
-+ [{eigentrail} 0.2.2](https://cran.r-project.org/package=eigentrail): Checked Covariance Trajectories and Eigenspace Stability
-+ [{DisentFunSpaces} 0.8.1](https://cran.r-project.org/package=DisentFunSpaces): Build and Compare Functional Spaces from Mixed-Type Trait Data
-+ [{traittree} 0.1.0](https://cran.r-project.org/package=traittree): Scale Phylogenies by Phenotypic Change
-+ [{sbom} 0.1.1](https://cran.r-project.org/package=sbom): Create, Read and Validate Software Bills of Materials
-+ [{poissonexact} 0.1.0](https://cran.r-project.org/package=poissonexact): Exact Conditional Inference for Poisson Regression
-+ [{pidpos} 0.1.0](https://cran.r-project.org/package=pidpos): Detection of Personal Data via Natural Language Processing
-+ [{neuronsDG} 1.0.2](https://cran.r-project.org/package=neuronsDG): Modelling Neurons via Dichotomized Gaussians
-+ [{glmmpa} 2.0.0](https://cran.r-project.org/package=glmmpa): Power Approximation for Generalized Linear Mixed Models
-+ [{bibliolatam} 1.0.0](https://cran.r-project.org/package=bibliolatam): Latin American Bibliographic Data Parsers for 'bibliometrix'
-+ [{simling} 0.1.0](https://cran.r-project.org/package=simling): Simulated Linguistic Data for Teaching and Learning Statistics
-+ [{robview} 0.1.0](https://cran.r-project.org/package=robview): Comprehensive Visualization of Risk-of-Bias Assessments
+
+
+
+# Fetching CRANberries NEW FAILED ##
+
 
 
