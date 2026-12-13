@@ -58,6 +58,8 @@ TODO add image hist10-1.svg
 
 + [Updating posterior sampling code for gratia 0.12.1](https://fromthebottomoftheheap.net/2026/12/08/gratia-sampling-migration/)
 
++ [What would it take to reverse a two-point difference?](https://doesithold.hashnode.dev/what-would-it-take-to-reverse-a-two-point-difference) - Use base R to find when missing day-30 measurements could change the ordering of two group means.
+
 
 ### Resources
 
