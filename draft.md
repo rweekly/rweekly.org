@@ -34,6 +34,8 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### Tutorials
 
++ [Why base R read.csv() renames a duplicate CSV header to Amount.2](https://kit.chcbz.net/collections/commerce/r-read-csv-duplicate-column-names.html) - Compare the original and imported names by position and check which values survive.
+
 
 ### Resources
 
