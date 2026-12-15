@@ -18,7 +18,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### Insights
 
-
++ [ggtypst: The Story of Building My First R Package](https://yousa-mirage.github.io/Blog/2026-12-15-ggtypst/) - How ggtypst, an R package that renders Typst text and math in ggplot2, grew from a simple question, and why its 0.2 release rewrote the rendering pipeline.
 
 ### R in the Real World
 
@@ -59,6 +59,8 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 ### Updated Packages
 
 <i>🔍 [Search on R-universe](https://r-universe.dev/search/) 🔍</i>
+
++ [ggtypst 0.2.1](https://github.com/Yousa-Mirage/ggtypst/releases/tag/v0.2.1) - Typst text and math (or LaTeX math via MiTeX) in ggplot2, with no Typst or LaTeX install needed. 0.2.0 replaced the SVG renderer with native glyphs and paths (3–7× faster), and 0.2.1 adds font weights, `typst_fonts()` and custom Typst preambles.
 
 ### Videos and Podcasts
 
