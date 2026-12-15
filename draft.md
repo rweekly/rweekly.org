@@ -54,7 +54,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 **GitHub or Bitbucket or GitLab**
 
-
++ [{polarsreadstat} 0.2.1](https://github.com/Yousa-Mirage/PolarsReadStat) - Reads SAS, Stata and SPSS files into r-polars DataFrames with a multi-threaded Rust parser, 12 to 61 times faster than haven in benchmarks.
 
 ### Updated Packages
 
