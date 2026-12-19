@@ -28,6 +28,8 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 
 
++ [How three games can flip a baseball forecast verdict in base R](https://jacobiusmakes.github.io/parlayapi-notebooks/mlb-score-bounds/)
+
 ### R in Academia
 
 
