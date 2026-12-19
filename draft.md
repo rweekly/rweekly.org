@@ -115,6 +115,8 @@ Events in 3 Months:
 
 ### Datasets
 
++ [Saudi Arabia AI Statistics 2026](https://saudiwe.com/data/) - open CSV/JSON dataset of 19 Saudi AI indicators (SDAIA, GASTAT, Ministry of Commerce), R-ready: `readr::read_csv("https://raw.githubusercontent.com/saudiwe/saudi-arabia-ai-statistics-2026/main/saudi-arabia-ai-statistics-2026.csv")`.
+
 
 ### Connect
 
