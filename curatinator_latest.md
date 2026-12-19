@@ -24,7 +24,6 @@
 + [Paper: 'Statistics 101, 201, and 202: Three Shiny Apps for Teaching Probability Distributions, Inferential Statistics, and Simple Linear Regression'](https://statsandr.com/blog/paper-statistics-101-201-and-202-three-shiny-apps-for-teaching-probability-distributions-inferential-statistics-and-simple-linear-regression/)
 + [¿Se te olvida hacer _pull_? Esta función te avisa al iniciar RStudio!](https://bastianolea.rbind.io/blog/2026-12-16/)
 + [Plantilla de reporte Quarto de regiones y comunas de Chile](https://bastianolea.rbind.io/blog/2026-12-15/)
-+ [vital package v3.0.0](https://robjhyndman.com/hyndsight/vital3/)
 + [What’s New in R: December 14, 2026](https://rfortherestofus.com/2026/12/whats-new-in-r-december-14-2026)
 + [ TidyTuesday 2026/50 ](https://karaman.is/blog/2026/12/tidytuesday-2026-50)
 + [A/B testing my résumé, six years later: a post-mortem on 43 applications](https://blog.davidlindelof.com/posts/2026/12/a-b-testing-my-resume-results/)
@@ -41,9 +40,9 @@
 
 # CRANberries UPDATED: ##
 
-+ [{survinger} 0.1.1.1](https://cran.r-project.org/package=survinger): Design-Adjusted Inference for Pathogen Lineage Surveillance - [diffify](https://diffify.com/R/survinger)
-+ [{kntnr} 0.4.4](https://cran.r-project.org/package=kntnr): R Client for 'kintone' API - [diffify](https://diffify.com/R/kntnr)
-+ [{glmSTARMA} 1.1.0](https://cran.r-project.org/package=glmSTARMA): (Double) Generalized Linear Models for Spatio-Temporal Data - [diffify](https://diffify.com/R/glmSTARMA)
++ [{survinger} 0.1.2](https://cran.r-project.org/package=survinger): Design-Adjusted Inference for Pathogen Lineage Surveillance - [diffify](https://diffify.com/R/survinger)
++ [{kntnr} 0.5.0](https://cran.r-project.org/package=kntnr): R Client for 'Kintone' API - [diffify](https://diffify.com/R/kntnr)
++ [{glmSTARMA} 1.2.0](https://cran.r-project.org/package=glmSTARMA): (Double) Generalized Linear Models for Spatio-Temporal Data - [diffify](https://diffify.com/R/glmSTARMA)
 + [{evreg} 1.1.1](https://cran.r-project.org/package=evreg): Evidential Regression - [diffify](https://diffify.com/R/evreg)
 + [{evclust} 2.0.3](https://cran.r-project.org/package=evclust): Evidential Clustering - [diffify](https://diffify.com/R/evclust)
 + [{daltoolboxdp} 1.12.767](https://cran.r-project.org/package=daltoolboxdp): Deep ++ Extensions for 'daltoolbox' - [diffify](https://diffify.com/R/daltoolboxdp)
@@ -53,7 +52,7 @@ Analysis - [diffify](https://diffify.com/R/cepiweek)
 + [{rswipl} 10.1.16](https://cran.r-project.org/package=rswipl): Embed 'SWI'-'Prolog' - [diffify](https://diffify.com/R/rswipl)
 + [{riskRegression} 2026.03.11](https://cran.r-project.org/package=riskRegression): Risk Regression Models and Prediction Scores for Survival
 Analysis with Competing Risks - [diffify](https://diffify.com/R/riskRegression)
-+ [{Rcausality} 0.0.12](https://cran.r-project.org/package=Rcausality): Causality Analysis for Time Series and Panel Data - [diffify](https://diffify.com/R/Rcausality)
++ [{Rcausality} 0.0.13](https://cran.r-project.org/package=Rcausality): Causality Analysis for Time Series and Panel Data - [diffify](https://diffify.com/R/Rcausality)
 + [{mlr3cluster} 0.7.0](https://cran.r-project.org/package=mlr3cluster): Cluster Extension for 'mlr3' - [diffify](https://diffify.com/R/mlr3cluster)
 + [{DSIR} 0.15.0](https://cran.r-project.org/package=DSIR): Data Science Infrastructure for Global Health - [diffify](https://diffify.com/R/DSIR)
 + [{dcorVS} 1.1](https://cran.r-project.org/package=dcorVS): Variable Selection Algorithms Using the Distance Correlation - [diffify](https://diffify.com/R/dcorVS)
@@ -281,7 +280,7 @@ Images
 + [{squidSim} 1.0.0](https://cran.r-project.org/package=squidSim): Flexible and Reproducible Structured Simulations
 + [{SICoxCURE} 0.1.0](https://cran.r-project.org/package=SICoxCURE): Single-Index/Cox Mixture Cure Model
 + [{shinybws} 0.1.1](https://cran.r-project.org/package=shinybws): 'shiny' Application for Best-Worst Scaling Case 1
-+ [{Rcausality} 0.0.12](https://cran.r-project.org/package=Rcausality): Causality Analysis for Time Series and Panel Data
++ [{Rcausality} 0.0.13](https://cran.r-project.org/package=Rcausality): Causality Analysis for Time Series and Panel Data
 + [{pippy} 0.0.4](https://cran.r-project.org/package=pippy): Orchestrate Functional Workflows Across Scenarios
 + [{PastMoments} 0.1.1](https://cran.r-project.org/package=PastMoments): Reconstruct Empirical Moments of Traits Through Phylogenetic
 Time
