@@ -82,6 +82,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 ### Shiny Apps
 
 
++ [exmort](https://shanlong-who.github.io/excess-mortality/) - How much does the choice of baseline change an excess mortality estimate? Compare models using monthly registered deaths from the Philippines in this Shiny app.
 
 ### R Internationally
 
