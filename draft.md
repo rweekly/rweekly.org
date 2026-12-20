@@ -41,6 +41,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 + [Why base R read.csv() renames a duplicate CSV header to Amount.2](https://kit.chcbz.net/collections/commerce/r-read-csv-duplicate-column-names.html) - Compare the original and imported names by position and check which values survive.
 
++ [Why two aligned plots can still be 4 mm off](https://shanlong-who.github.io/DSIR-blog/posts/ggforma-panel-alignment/) - Use ggforma to measure a mismatch between ggplot2 and lattice axes, then fix it by changing one scale setting.
 
 ### Resources
 
