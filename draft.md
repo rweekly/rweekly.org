@@ -69,6 +69,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 + [ggtypst 0.2.1](https://github.com/Yousa-Mirage/ggtypst/releases/tag/v0.2.1) - Typst text and math (or LaTeX math via MiTeX) in ggplot2, with no Typst or LaTeX install needed. 0.2.0 replaced the SVG renderer with native glyphs and paths (3–7× faster), and 0.2.1 adds font weights, `typst_fonts()` and custom Typst preambles.
 + [{qol} 1.3.7](https://cran.r-project.org/package=qol): Powerful 'SAS' Inspired Concepts for more Efficient Bigger Outputs + [diffify](https://diffify.com/R/qol)
++ [{fetwfe} 1.57.0](https://gregoryfaletto.com/2026/12/14/now-on-cran-fetwfe-version-1-57-0/) - Fused extended two-way fixed effects for difference-in-differences with staggered adoption. This release makes cross-validation the default for penalty selection, adds simultaneous confidence bands and tighter default standard errors, and adds new extractors, fusion structures and vignettes.
 
 ### Videos and Podcasts
 
