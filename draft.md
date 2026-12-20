@@ -81,6 +81,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### Shiny Apps
 
++ [cataScience](https://shanlong-who.github.io/cata/?lang=en) - Join two cat café tables and see why equal counts can give different percentages in this browser-based Shiny lesson.
 
 
 ### R Internationally
