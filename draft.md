@@ -150,6 +150,8 @@ Detectors
 
 + [{qol} 1.3.7](https://cran.r-project.org/package=qol): Powerful 'SAS' Inspired Concepts for more Efficient Bigger Outputs + [diffify](https://diffify.com/R/qol)
 
++ [{DSIR} 1.0.0](https://cran.r-project.org/package=DSIR) - Check country-year coverage in WHO and UN data, resume interrupted GHO downloads and cite the source of each extract.
+
 + [{RcppArmadillo} 15.8.1-1](http://dirk.eddelbuettel.com/blog/2026/12/17#rcpparmadillo_15.8.1-1) - New Upstream Bug Fix
 
 + [{crc32c} 0.0.4](http://dirk.eddelbuettel.com/blog/2026/12/15#crc32c_0.0.4) - Yet Another Release for CMake
