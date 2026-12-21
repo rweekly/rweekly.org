@@ -47,6 +47,9 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 **CRAN**
 
++ [{spconform} 0.2.0](https://amjed-droid.github.io/spconform/) - Distribution-free conformal prediction intervals for spatially and spatio-temporally dependent data, with local calibration and coverage diagnostics; on CRAN and listed in the CRAN Spatial Task View. By Ahmed Sattar Jabbar.
+
+
 
 **Bioconductor**
 
