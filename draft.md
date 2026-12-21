@@ -34,6 +34,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### Tutorials
 
++ [Recovering missing half-time scores in R: a Premier League data audit](https://gyeonggipan.com/resources/epl-2023-26-score-validation/#r-tutorial) - Use jsonlite to recover implied half-time scores for 54 scoreless finals across 1,140 completed fixtures and compare draw rates among half-time ties.
 
 ### Resources
 
