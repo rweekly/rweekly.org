@@ -63,6 +63,8 @@ This week’s release was curated by [Jon Calder](https://bsky.app/profile/jonmc
 
 + [Why base R read.csv() renames a duplicate CSV header to Amount.2](https://kit.chcbz.net/collections/commerce/r-read-csv-duplicate-column-names.html) - Compare the original and imported names by position and check which values survive.
 
++ [Why two aligned plots can still be 4 mm off](https://shanlong-who.github.io/DSIR-blog/posts/ggforma-panel-alignment/) - Use ggforma to measure a mismatch between ggplot2 and lattice axes, then fix it by changing one scale setting.
+
 + [Bipartite matching by @ellis2013nz](https://freerangestats.info/blog/2026/12/13/colour-preferences)
 
 + [Parameterized Quarto Reports with Detroit Crime Data](http://nvietto.rbind.io/blog/param/)
