@@ -101,6 +101,7 @@ Events in 3 Months:
 
 ### Datasets
 
++ [Cube Sudoku Benchmark](https://www.dream-factory.app/cubesudoku/en/datasets) - Can you tell a puzzle’s difficulty from its clue count? Explore 5,000 puzzles in R and compare the solving techniques used on 472 puzzles that each start with 75 clues. Includes a CSV and a reproducible R script.
 
 ### Connect
 
