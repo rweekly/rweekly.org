@@ -206,6 +206,8 @@ Algorithm Found in MINPACK, Plus Support for Bounds - [diffify](https://diffify.
 
 ### Shiny Apps
 
++ [cataScience](https://shanlong-who.github.io/cata/?lang=en) - Join two cat café tables and see why equal counts can give different percentages in this browser-based Shiny lesson.
+
 + [Creating a Christmas advent calendar in Shiny](https://www.jumpingrivers.com/blog/ai-advent-calendar-shiny/)
 
 + [Paper: 'Statistics 101, 201, and 202: Three Shiny Apps for Teaching Probability Distributions, Inferential Statistics, and Simple Linear Regression'](https://statsandr.com/blog/paper-statistics-101-201-and-202-three-shiny-apps-for-teaching-probability-distributions-inferential-statistics-and-simple-linear-regression/)
