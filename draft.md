@@ -17,13 +17,13 @@ This week’s release was curated by [Jon Calder](https://bsky.app/profile/jonmc
 
 ### Insights
 
++ [Positron December Release Highlights](https://opensource.posit.co/blog/2026-12-15_positron-2026-12-release/)
+
 + [ggtypst: The Story of Building My First R Package](https://yousa-mirage.github.io/Blog/2026-12-15-ggtypst/) - How ggtypst, an R package that renders Typst text and math in ggplot2, grew from a simple question, and why its 0.2 release rewrote the rendering pipeline.
 
 + [AI and R package validation at R+AI 2026](https://r-consortium.org/posts/ai-and-r-package-validation-at-rplusai-2026/)
 
 + [rOpenSci News Digest, December 2026](https://ropensci.org/blog/2026/12/17/news-december-2026/)
-
-+ [Open source, AI, and me](https://nrennie.rbind.io/blog/open-source-ai-r/)
 
 + [One commit at a time: how duckdb and igraph keep up with their C and C++ cores](https://www.cynkra.com/blog/2026-12-14-vendoring-one-commit-at-a-time/)
 
@@ -41,21 +41,15 @@ This week’s release was curated by [Jon Calder](https://bsky.app/profile/jonmc
 
 + [vital package v3.0.0](https://robjhyndman.com/hyndsight/vital3/)
 
-### R in the Real World
++ [Open source, AI, and me](https://nrennie.rbind.io/blog/open-source-ai-r/)
 
-
-
-### R in Organizations
-
-+ [How three games can flip a baseball forecast verdict in base R](https://jacobiusmakes.github.io/parlayapi-notebooks/mlb-score-bounds/)
-
-+ [Positron December Release Highlights](https://opensource.posit.co/blog/2026-12-15_positron-2026-12-release/)
-
-### R in Academia
-
-
+![Open source, AI, and me](https://raw.githubusercontent.com/rweekly/image/master/2026/W52/cran_chart.png)
 
 ### Tutorials
+
++ [TidyTuesday 2026/50](https://karaman.is/blog/2026/12/tidytuesday-2026-50)
+
+![TidyTuesday 2026/50](https://raw.githubusercontent.com/rweekly/image/master/2026/W52/_shelter_lifesaving.png)
 
 + [USGS WaterServices shuts down on 22 February 2027: moving from readNWIS to read_waterdata](https://cybernative.ai/guides/usgs-waterservices-decommission-dataretrieval/) - dataRetrieval 2.7.27 already errors on readNWISdv and readNWISuv; which read_waterdata_*() function replaces each, and a check for the new API's 10-row default when you call it without the package.
 
@@ -69,10 +63,6 @@ This week’s release was curated by [Jon Calder](https://bsky.app/profile/jonmc
 
 + [Parameterized Quarto Reports with Detroit Crime Data](http://nvietto.rbind.io/blog/param/)
 
-+ [ TidyTuesday 2026/50 ](https://karaman.is/blog/2026/12/tidytuesday-2026-50)
-
-+ [A/B testing my résumé, six years later: a post-mortem on 43 applications](https://blog.davidlindelof.com/posts/2026/12/a-b-testing-my-resume-results/)
-
 + [Dataset-JSON Is Replacing the XPT Transport: What Changes in Your Pipeline](https://techworkslab.com/insights-dataset-json-replacing-xpt)
 
 + [The Analysis Data Reviewer's Guide (ADRG): The Document That Decides How Fast Your Review Goes](https://techworkslab.com/insights-analysis-data-reviewers-guide)
@@ -83,15 +73,16 @@ This week’s release was curated by [Jon Calder](https://bsky.app/profile/jonmc
 
 + [Can your forecast see tomorrow?](https://israeldi.github.io/r-tutorials/forecast-before-tomorrow/)
 
-### Resources
++ [How three games can flip a baseball forecast verdict in base R](https://jacobiusmakes.github.io/parlayapi-notebooks/mlb-score-bounds/)
 
++ [A/B testing my résumé, six years later: a post-mortem on 43 applications](https://blog.davidlindelof.com/posts/2026/12/a-b-testing-my-resume-results/)
 
+![A/B testing my résumé, six years later: a post-mortem on 43 applications](https://raw.githubusercontent.com/rweekly/image/master/2026/W52/fig-mc-audit-1.png)
 
 ### New Packages
 
 <!-- <p class="added-hostname"><a href="https://rweekly.org/live" target="_blank" class="externalLink">📦 <i>Go Live for More New Pkgs</i> 📦</a></p> --> 
 <p class="added-hostname"><a href="https://dirk.eddelbuettel.com/cranberries/cran/new/" target="_blank" class="externalLink">📦 <i>Keep up to date wtih CRANberries</i> 📦</a></p>
-
 
 **CRAN**
 
@@ -136,13 +127,10 @@ Detectors
 
 + [{quickped} 4.6.0.1](https://cran.r-project.org/package=quickped): Interactive Pedigree Creation and Analysis
 
-**Bioconductor**
-
-
-
 **GitHub or Bitbucket or GitLab**
 
 + [{polarsreadstat} 0.2.1](https://github.com/Yousa-Mirage/PolarsReadStat) - Reads SAS, Stata and SPSS files into r-polars DataFrames with a multi-threaded Rust parser, 12 to 61 times faster than haven in benchmarks.
+
 + [{knownAt} 0.3.0](https://github.com/umeshtharukaofficial/knownAt) - Point-in-time correct feature engineering: build historical ML features using only facts that had occurred and were available at each prediction time, with dual-clock (event time and known time) eligibility, safety lags, windowed aggregations and audit diagnostics for late-arriving records. Docs and quick start at https://umeshtharukaofficial.github.io/knownAt/
 
 ### Updated Packages
@@ -203,20 +191,17 @@ Algorithm Found in MINPACK, Plus Support for Bounds - [diffify](https://diffify.
 
 + [Listen to the R-Weekly Highlights Podcast](https://serve.podhome.fm/r-weekly-highlights)
 
-
-### Gist & Cookbook
-
-
-
 ### Shiny Apps
 
 + [cataScience](https://shanlong-who.github.io/cata/?lang=en) - Join two cat café tables and see why equal counts can give different percentages in this browser-based Shiny lesson.
 
-+ [Creating a Christmas advent calendar in Shiny](https://www.jumpingrivers.com/blog/ai-advent-calendar-shiny/)
-
 + [exmort](https://shanlong-who.github.io/excess-mortality/) - How much does the choice of baseline change an excess mortality estimate? Compare models using monthly registered deaths from the Philippines in this Shiny app.
 
 + [Paper: 'Statistics 101, 201, and 202: Three Shiny Apps for Teaching Probability Distributions, Inferential Statistics, and Simple Linear Regression'](https://statsandr.com/blog/paper-statistics-101-201-and-202-three-shiny-apps-for-teaching-probability-distributions-inferential-statistics-and-simple-linear-regression/)
+
++ [Creating a Christmas advent calendar in Shiny](https://www.jumpingrivers.com/blog/ai-advent-calendar-shiny/)
+
+![Creating a Christmas advent calendar in Shiny](https://raw.githubusercontent.com/rweekly/image/master/2026/W52/advent-calendar.png)
 
 ### R Internationally
 
@@ -232,9 +217,6 @@ Algorithm Found in MINPACK, Plus Support for Bounds - [diffify](https://diffify.
 
 Updates from [R Core](http://developer.r-project.org/blosxom.cgi/R-devel/NEWS):
 
-### Call for Participation
-
-
 ### Upcoming Events in 3 Months
 
 Events in 3 Months:
@@ -247,9 +229,6 @@ Events in 3 Months:
 
 + [Weekly R Workshops for Ukraine](https://sites.google.com/view/dariia-mykhailyshyna/main/r-workshops-for-ukraine)
 
-### Grants & Funding
-
-
 ### Datasets
 
 + [Saudi Arabia AI Statistics 2026](https://saudiwe.com/data/) - open CSV/JSON dataset of 19 Saudi AI indicators (SDAIA, GASTAT, Ministry of Commerce), R-ready: `readr::read_csv("https://raw.githubusercontent.com/saudiwe/saudi-arabia-ai-statistics-2026/main/saudi-arabia-ai-statistics-2026.csv")`.
@@ -258,7 +237,18 @@ Events in 3 Months:
 
 <i>[Join the Data Science Learning Community](https://DSLC.io/)</i>
 
-### rtistry
-
-
 ### Quotes of the Week
+
+<blockquote class="bluesky-embed" data-bluesky-uri="at://did:plc:s5sz3q5ffbgcdymwohle4tmf/app.bsky.feed.post/3n53skk5dqy2z" data-bluesky-cid="bafyreieur3yizhcn3ipatamzo7en57rka2xahncv75cfijdgytwx4hjtqa" data-bluesky-embed-color-mode="light"><p lang="en">This week&#x27;s #TidyTuesday is about TIME&#x27;s Person of the Year. Out of 106 names in 100 years, 8 are women. A typographic approach, using {string2path} to stretch the names.
+
+Code: github.com/gkaramanis/t...
+
+#RStats #dataviz<br><br><a href="https://bsky.app/profile/did:plc:s5sz3q5ffbgcdymwohle4tmf/post/3n53skk5dqy2z?ref_src=embed">[image or embed]</a></p>&mdash; Georgios Karamanis (<a href="https://bsky.app/profile/did:plc:s5sz3q5ffbgcdymwohle4tmf?ref_src=embed">@karaman.is</a>) <a href="https://bsky.app/profile/did:plc:s5sz3q5ffbgcdymwohle4tmf/post/3n53skk5dqy2z?ref_src=embed">12:23 · Dec 20, 2026</a></blockquote><script async src="https://embed.bsky.app/static/embed.js" charset="utf-8"></script>
+
+<blockquote class="bluesky-embed" data-bluesky-uri="at://did:plc:gshwguybni576iljogtvdc5v/app.bsky.feed.post/3n54deuvxfc2r" data-bluesky-cid="bafyreieuwnhxannztvc2fi2sp3rkx2i4edt6gf7abgtwaei7mf2qxd2iqq" data-bluesky-embed-color-mode="light"><p lang="en">How can we make 2027 the year of #RStats blogging? Follow @gabspalomo.bsky.social’s lead! Write about the cool stuff you’re learning and doing 💕<br><br><a href="https://bsky.app/profile/did:plc:gshwguybni576iljogtvdc5v/post/3n54deuvxfc2r?ref_src=embed">[image or embed]</a></p>&mdash; Isabella Velásquez (<a href="https://bsky.app/profile/did:plc:gshwguybni576iljogtvdc5v?ref_src=embed">@ivelasq3.bsky.social</a>) <a href="https://bsky.app/profile/did:plc:gshwguybni576iljogtvdc5v/post/3n54deuvxfc2r?ref_src=embed">17:24 · Dec 20, 2026</a></blockquote><script async src="https://embed.bsky.app/static/embed.js" charset="utf-8"></script>
+
+<blockquote class="bluesky-embed" data-bluesky-uri="at://did:plc:tczqg3f3dgws2capon74dufj/app.bsky.feed.post/3n4ybmyd75s24" data-bluesky-cid="bafyreiclmoyzqcht5y5dpkmxxt2thcpzcg35ruccmd2k7rgen6zaw5hwzu" data-bluesky-embed-color-mode="light"><p lang="en">tinytable 0.20.0 for #RStats is out on CRAN and it&#x27;s a massive release! It&#x27;s full of stuff, but the headliners are native styles and formatting for DOCX, and powerful new interactive tables.
+
+tinytable remains super simple, ultra-flexible, and deps free!
+
+vincentarelbundock.github.io/tinytable/<br><br><a href="https://bsky.app/profile/did:plc:tczqg3f3dgws2capon74dufj/post/3n4ybmyd75s24?ref_src=embed">[image or embed]</a></p>&mdash; Vincent Arel-Bundock (<a href="https://bsky.app/profile/did:plc:tczqg3f3dgws2capon74dufj?ref_src=embed">@vincentab.bsky.social</a>) <a href="https://bsky.app/profile/did:plc:tczqg3f3dgws2capon74dufj/post/3n4ybmyd75s24?ref_src=embed">2:42 · Dec 19, 2026</a></blockquote><script async src="https://embed.bsky.app/static/embed.js" charset="utf-8"></script>
