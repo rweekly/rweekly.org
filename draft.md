@@ -210,6 +210,8 @@ Algorithm Found in MINPACK, Plus Support for Bounds - [diffify](https://diffify.
 
 + [Creating a Christmas advent calendar in Shiny](https://www.jumpingrivers.com/blog/ai-advent-calendar-shiny/)
 
++ [exmort](https://shanlong-who.github.io/excess-mortality/) - How much does the choice of baseline change an excess mortality estimate? Compare models using monthly registered deaths from the Philippines in this Shiny app.
+
 + [Paper: 'Statistics 101, 201, and 202: Three Shiny Apps for Teaching Probability Distributions, Inferential Statistics, and Simple Linear Regression'](https://statsandr.com/blog/paper-statistics-101-201-and-202-three-shiny-apps-for-teaching-probability-distributions-inferential-statistics-and-simple-linear-regression/)
 
 ### R Internationally
