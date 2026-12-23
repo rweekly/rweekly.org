@@ -34,6 +34,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### Tutorials
 
++ [Why two years of child mortality data produced 48 rows in R](https://shanlong-who.github.io/DSIR-blog/posts/mortality-join/) - Check population groups before joining WHO and UN estimates by country and year.
 
 ### Resources
 
