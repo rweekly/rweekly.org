@@ -34,6 +34,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### Tutorials
 
++ [Can I call this a 2025 table? Checking five health indicators in R](https://shanlong-who.github.io/DSIR-blog/posts/latest-year/)
 
 ### Resources
 
