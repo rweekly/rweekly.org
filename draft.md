@@ -47,6 +47,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 **CRAN**
 
++ [{metrodag} 0.3.0](https://cran.r-project.org/package=metrodag) - Lays out and draws causal DAGs automatically as publication-ready figures in a metro-map style. The same graph always gives the same drawing, figures export at journal column widths, and one layout can show several analyses of the same graph. [Documentation](https://hdbt.github.io/metrodag/)
 
 **Bioconductor**
 
