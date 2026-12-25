@@ -47,6 +47,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 **CRAN**
 
++ [{internetdata} 1.0.0](https://docs.internetdata.io/sdks/r?utm_source=rweekly&utm_medium=referral&utm_campaign=listing) - Look up IP addresses, autonomous systems and domains from R: the country and network of each address, and on a paid plan its city, company and whether it's a VPN, proxy or hosting server.
 
 **Bioconductor**
 
