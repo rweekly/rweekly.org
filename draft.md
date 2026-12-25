@@ -22,6 +22,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### R in the Real World
 
++ [Does a slot remember the last spin?](https://slotaudit.github.io/slotauditr/articles/does-a-slot-remember.html) - A test of independence on 1,300,000 counted slot spins: does a spin that paid, or a run of ten dead spins, change the next one? With all code and a place to test a hunch of your own.
 
 
 ### R in Organizations
@@ -54,6 +55,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 **GitHub or Bitbucket or GitLab**
 
++ [{slotauditr}](https://slotaudit.github.io/slotauditr/) - Loads the open round-by-round data of SlotAudit: slot rounds counted in the studios' free demos, with what each one cost and paid.
 
 
 ### Updated Packages
