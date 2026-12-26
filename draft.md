@@ -34,6 +34,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### Tutorials
 
++ [How many human labels does an AI judge audit need?](https://pchi1606.github.io/judgeaudit/articles/how-many-human-labels.html) - judgeaudit sizes the human check, measures agreement with intervals, and adjusts prevalence for judge error, with a worked example.
 
 ### Resources
 
@@ -47,6 +48,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 **CRAN**
 
++ [{judgeaudit} 0.1.0](https://cran.r-project.org/package=judgeaudit): Design and Analysis of Human Gold-Standard Audits of AI Judges
 
 **Bioconductor**
 
