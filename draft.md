@@ -18,7 +18,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### Insights
 
-
++ [data.table, I still love you](https://atrebas.github.io/post/2026-12-05-datatable-i-still-love-you/)
 
 ### R in the Real World
 
