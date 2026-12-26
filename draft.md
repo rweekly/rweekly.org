@@ -37,6 +37,8 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### Resources
 
++ [Every answer is right](https://juantorres29.github.io/answer-key/) - Nine questions on published data and 23 answers, all of them right: which one R gives by default, which ones Stata, SAS or Python give, and what to write to get the others.
+
 
 
 ### New Packages
