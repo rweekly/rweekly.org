@@ -34,6 +34,10 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### Tutorials
 
+[How do you know how your sample was drawn?](https://www.stats4d.com/writing/posts/replay-a-sample/)
+
+[What could we call a svyverse?](https://www.stats4d.com/writing/posts/svyverse/)
+
 
 ### Resources
 
