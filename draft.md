@@ -54,6 +54,8 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 **GitHub or Bitbucket or GitLab**
 
++ [biasProxyR 0.1.1](https://aamnanaveed.github.io/biasProxyR/) - Sampling effort proxies for species distribution models ([GitHub](https://github.com/AamnaNaveed/biasProxyR)).
+
 
 
 ### Updated Packages
