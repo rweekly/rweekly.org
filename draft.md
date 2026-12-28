@@ -22,6 +22,8 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### R in the Real World
 
++ [How issuer coverage changes a weekend price comparison in base R](https://docs.feel.cash/developers-and-integrators/tokenized-stocks-api#compare-weekend-quotes-in-r)
+
 
 
 ### R in Organizations
