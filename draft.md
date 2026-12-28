@@ -34,6 +34,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### Tutorials
 
++ [Why the weekly search position moved](https://www.dataviqo.com/tools/search-position-check)
 
 ### Resources
 
