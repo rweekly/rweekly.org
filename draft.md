@@ -34,6 +34,8 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### Tutorials
 
++ [Google Ads offline conversions in R: what write.csv breaks](https://meetadmiral.com/blog/google-ads-offline-conversions-r)
+
 
 ### Resources
 
