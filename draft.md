@@ -22,6 +22,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### R in the Real World
 
++ [Which AI tools drop out when a ranking disappears?](https://agentparts.dev/guides/ai-tool-rankings-in-r/) - Use base R to measure how much GitHub, npm, PyPI and VS Code overlap across 451 tool profiles.
 
 
 ### R in Organizations
