@@ -30,12 +30,18 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### R in Academia
 
++ [Reproducing and Catching Issues: Students vs AI Agents](https://jrepstat.fairpressjournals.com/articles/reproducing-and-catching-issues-students-vs-ai-agents/) - In 39 bachelor's and master's theses, students reimplemented the analyses of 38 economics articles in R as RTutor exercises. The paper compares the issues the students found with those an AI agent finds.
+
 
 
 ### Tutorials
 
++ [Fitting segmented mixed models with random changepoints in R](https://jrepstat.fairpressjournals.com/articles/fitting-segmented-mixed-models-with-random-changepoints-in-r/) - R code to fit segmented mixed models with random changepoints, with examples from the segmented package.
+
 
 ### Resources
+
++ [Taking R to its limits: 90+ tips](https://jrepstat.fairpressjournals.com/articles/taking-r-to-its-limits-90-tips/) - More than 90 tips for efficient R code without C++, with general programming advice and ways to avoid numerical overflows.
 
 
 
