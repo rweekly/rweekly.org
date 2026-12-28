@@ -38,6 +38,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 ### Resources
 
 
++ [PatentRef](https://patentref.io/) - A PatentsView-format API for US patent grants since 1976. The development version of the rOpenSci patentsview package on GitHub can point at it with PATENTSVIEW_BASE_URL; the CRAN release is still 1.0.0. Free key, 1,000 requests a month.
 
 ### New Packages
 
