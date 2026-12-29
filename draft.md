@@ -18,6 +18,8 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### Insights
 
++ [Bayesian hyperparameters in 3 spoonfuls (II): what happens when you race five tuners in R](https://3cucharadas.cl/en/mlops/bayes-hiperparametros-r/) — A replicated 12,500-fit LightGBM benchmark in `tidymodels` (`tune` 2.1.0 + `GauPro`, `finetune`) and `mlr3mbo` on Chile's public Social Registry sample (91,578 households), with 2-D surrogate animations, a silent fold-drop safeguard, and exact native TreeSHAP vs. tabular LIME.
+
 
 
 ### R in the Real World
