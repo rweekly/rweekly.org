@@ -34,6 +34,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### Tutorials
 
++ [Do R and stats need two references?](https://rpubs.com/FrontierResearch/r-package-citations) - Compare the BibTeX entries for R and all 14 base packages with citation() and toBibtex().
 
 ### Resources
 
