@@ -24,6 +24,8 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 
 
++ [613 correct picks each. Where did the NFL forecast gap come from?](https://jacobiusmakes.github.io/parlayapiR/articles/nfl-forecast-gap.html)
+
 ### R in Organizations
 
 
