@@ -101,6 +101,8 @@ Events in 3 Months:
 
 ### Datasets
 
++ [UK and EU retail CFD loss rates, 2018 to 2026](https://tradinglookup.com/brokers/cfd-loss-rates/) - open CSV (CC BY 4.0) of 404 quarterly figures from 18 providers, showing the percentage of retail accounts that lose money: `readr::read_csv("https://tradinglookup.com/data/cfd-loss-rates-history.csv")`.
+
 
 ### Connect
 
