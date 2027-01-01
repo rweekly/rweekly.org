@@ -54,6 +54,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 **GitHub or Bitbucket or GitLab**
 
++ [keycoverage 0.1.0](https://github.com/poyeshsoftware/keycoverage) - Check the size of an equality join before creating the result. This base R package flags duplicate and unmatched keys, reports the affected row numbers and can stop a pipeline if a declared relationship fails.
 
 
 ### Updated Packages
