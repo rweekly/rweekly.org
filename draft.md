@@ -34,6 +34,7 @@ This week’s release was curated by [](), with help from the R Weekly team memb
 
 ### Tutorials
 
++ [Rebuild a job board from out-of-order events in base R](https://github.com/thejobsapi/job-feed-sync-test-kit/blob/main/snapshot-in-r.md)
 
 ### Resources
 
